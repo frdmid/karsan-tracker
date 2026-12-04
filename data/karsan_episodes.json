@@ -1439,6 +1439,16 @@
       "minutes": 35,
       "collection_id": 1740654463
     },
+    "40c1a8037ad3": {
+      "id": "40c1a8037ad3",
+      "date": "2026-04-30",
+      "show": "The Trade Show by Wealthsimple",
+      "title": "Do markets move the world? | Cem Karsan | The Trade Show",
+      "link": "https://podcasts.apple.com/us/podcast/do-markets-move-the-world-cem-karsan-the-trade-show/id6810351844?i=1000793688539&uo=4",
+      "audio": "https://media.transistor.fm/6f80b3bc/25fdb251.mp3",
+      "minutes": 72,
+      "collection_id": 6810351844
+    },
     "f2238f80f9f0": {
       "id": "f2238f80f9f0",
       "date": "2026-04-29",
@@ -2089,5 +2099,5 @@
       "collection_id": 1128955736
     }
   },
-  "generated": "2026-12-03T02:35:23Z"
+  "generated": "2026-12-04T04:30:12Z"
 }
