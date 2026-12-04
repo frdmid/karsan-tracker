@@ -1,5 +1,17 @@
 {
   "episodes": {
+    "242c7d67c1a8": {
+      "id": "242c7d67c1a8",
+      "date": "2026-12-04",
+      "show": "Natalie Brunell's Coin Stories",
+      "title": "Cem Karsan: The 2027 Market Crash, the Next Big Print and When to Buy Bitcoin",
+      "link": "https://podcasts.apple.com/us/podcast/cem-karsan-the-2027-market-crash-the-next-big-print/id1569130932?i=1000805682822&uo=4",
+      "audio": "https://cdn.simplecast.com/media/audio/transcoded/6e28cb79-1265-4e14-b535-8eab36347648/b0f95d3c-f69f-4e48-8c2c-eff3b94c2063/episodes/audio/group/1fe3c3a1-91e1-47f1-8190-0770d6339ab0/group-item/1385404c-9fea-4ca1-b734-5ef180dbf691/128_default_tc.mp3?aid=rss_feed&feed=760kY6cd",
+      "minutes": 62,
+      "collection_id": 1569130932,
+      "transcript_status": "mangler",
+      "message": "Ingen transkripsjon i feeden. Lydtranskribering er av (TRANSCRIBE_AUDIO)."
+    },
     "ad35c5936192": {
       "id": "ad35c5936192",
       "date": "2026-11-27",
@@ -2099,5 +2111,5 @@
       "collection_id": 1128955736
     }
   },
-  "generated": "2026-12-04T04:30:12Z"
+  "generated": "2026-12-04T14:59:43Z"
 }
