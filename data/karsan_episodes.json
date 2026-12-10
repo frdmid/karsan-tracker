@@ -21,8 +21,65 @@
       "audio": "https://feeds.tastylive.com/media/CrQpJjkw/CrQpJjkw.mp3",
       "minutes": 16,
       "collection_id": 496019927,
-      "transcript_status": "mangler",
-      "message": "Ingen transkripsjon i feeden. Lydtranskribering er av (TRANSCRIBE_AUDIO)."
+      "transcript_status": "ok",
+      "message": null,
+      "analysis": {
+        "karsan_deltar": true,
+        "oppsummering": "Klipp fra tasty GUESTS 4. desember, dagen da en jobbrapport viste 6 000 tapte jobber og Nasdaq falt 2,5 %. Karsan beskriver et todelt marked: volatiliteten på indeksnivå er presset ned av opsjonsflyter, mens kredittstresset bygger seg opp under. Flytene topper seg fra Fed-møtet 9. desember til VIX-forfallet 16. desember. Kreditt er hovedproblemet, ikke arbeidsledighet. Han sammenligner med 2008 og mener bare staten kan stoppe en likviditetskrise.",
+        "pastander": [
+          {
+            "tema": "Flytene topper 16. desember",
+            "pastand": "Opsjonsflytene er sterkest fra Fed-møtet 9. desember til VIX-forfallet 16. desember, noe til 18. Deretter blir lavere likviditet i høytidene farlig, fordi de faller rett etter forfall.",
+            "tall": "",
+            "tidshorisont": "9. til 16. desember 2026",
+            "sitat": "that week the 9th to the 16th is really when stuff gets the strongest",
+            "tid_sek": 213,
+            "forhold": "endrer",
+            "gjelder_krav": "spx"
+          },
+          {
+            "tema": "Kreditt er problemet",
+            "pastand": "CDS globalt, også for Frankrike og hyperskalerne, begynte å stige da 10-årsrenten toppet 23. oktober. Det viser for mye gjeld og for få kjøpere. Kreditt, ikke arbeidsledighet, er det som vil smitte over på økonomien.",
+            "tall": "",
+            "tidshorisont": "siden 23. oktober 2026",
+            "sitat": "I think credit is the main is the big issue here",
+            "tid_sek": 373,
+            "forhold": "bekrefter",
+            "gjelder_krav": "ai_cds"
+          },
+          {
+            "tema": "Rekordfall i volatilitet",
+            "pastand": "Fallet i volatilitet målt på fast strike er det største noensinne på så kort tid. Likevel steg markedet lite, fordi makro og kreditt holder igjen.",
+            "tall": "",
+            "tidshorisont": "november til desember 2026",
+            "sitat": "This is the biggest decline on a fixed rate basis ever in history",
+            "tid_sek": 281,
+            "forhold": "nytt",
+            "gjelder_krav": ""
+          },
+          {
+            "tema": "Staten som redningsmann",
+            "pastand": "Nvidia var den siste store finansieringskilden for AI. Nå kan bare staten stoppe krisen, for eksempel med en egen finansieringsordning for AI. Han trekker linjer til Bear Stearns og 2008.",
+            "tall": "",
+            "tidshorisont": "kommende måneder",
+            "sitat": "until the US government comes and bails everybody out",
+            "tid_sek": 644,
+            "forhold": "bekrefter",
+            "gjelder_krav": "qe"
+          }
+        ],
+        "forslag": [
+          {
+            "hva": "Endre kontrollpunktet for S&P fra 18. til 16. desember, med 18. som mulig forlengelse",
+            "begrunnelse": "Han peker selv på VIX-forfallet 16. desember som toppen for flytene"
+          }
+        ]
+      },
+      "analyzed_at": "2026-12-10T11:12:03Z",
+      "model": "Claude i Claude Code (manuell analyse)",
+      "transcript_source": "YouTube, automatisk teksting lest i nettleser (klipp fra tastylive, 14 min)",
+      "transcript_url": "https://www.youtube.com/watch?v=RpVg5lSFwao",
+      "display_link": "https://www.youtube.com/watch?v=RpVg5lSFwao"
     },
     "ad35c5936192": {
       "id": "ad35c5936192",
@@ -2121,7 +2178,125 @@
       "audio": "https://traffic.megaphone.fm/TIFM7136313716.mp3?updated=1706729904",
       "minutes": 56,
       "collection_id": 1128955736
+    },
+    "2e2cf5fdfc20": {
+      "id": "2e2cf5fdfc20",
+      "date": "2026-12-10",
+      "show": "tastylive (YouTube)",
+      "title": "tasty Crumbs og Overtime med Cem Karsan, 8. til 10. desember 2026",
+      "link": "https://www.youtube.com/watch?v=2CgqZiid0o4",
+      "audio": null,
+      "minutes": 33,
+      "collection_id": null,
+      "transcript_status": "ok",
+      "message": null,
+      "analysis": {
+        "karsan_deltar": true,
+        "oppsummering": "Tre klipp fra tastylive: to fra 8. desember (14 min, https://www.youtube.com/watch?v=Q8iuMJsmv4Q, og 13 min, https://www.youtube.com/watch?v=mTb_i4KJm-0) og ett publisert 10. desember etter Fed-møtet (6 min). Før møtet ventet Karsan et dueaktig utfall: en heving med mild melding, eller ingen heving. Han begrunnet det med at Trump for første gang angrep Fed direkte helgen før. Fed hevet 25 basispunkter og signaliserte flere hevinger i 2027. Etter møtet sier han at hevingen gir Fed troverdighet, slik at den kan gjøre stor QE om seks til ni måneder uten å se ut som en seddelpresse. Samme dag kalte han hevingen en politisk feil på CNBC. Kreditt er hovedproblemet: CDS i AI-komplekset har steget siden toppen i 10-årsrenten 23. oktober, AA-spreader er verre enn BBB, og CCC har ikke fått lettelse. Bare én kjøper av gjeld er igjen, staten via Fed.",
+        "pastander": [
+          {
+            "tema": "Fed i desember, før møtet",
+            "pastand": "Fed er ikke uavhengig. Etter at Trump angrep Fed helgen før møtet ventet han et dueaktig utfall: en heving med mild melding, eller ingen heving. Tok han feil, kunne fallet akselerere.",
+            "tall": "25 bp eller 0",
+            "tidshorisont": "9. desember 2026",
+            "sitat": "I would expect from the Fed a very dovish outcome",
+            "tid_sek": 495,
+            "forhold": "endrer",
+            "gjelder_krav": "fed_des"
+          },
+          {
+            "tema": "Fed i desember, etter møtet",
+            "pastand": "Hevingen er spill for å gi Fed legitimitet. Da kan en stor QE om seks til ni måneder fremstå som faglig begrunnet. Han står på at Fed gjør det motsatte innen den tid.",
+            "tall": "",
+            "tidshorisont": "seks til ni måneder",
+            "sitat": "in the next 6 to9 months, the Fed will be doing the exact opposite",
+            "tid_sek": 128,
+            "forhold": "bekrefter",
+            "gjelder_krav": "qe"
+          },
+          {
+            "tema": "Policyfeil",
+            "pastand": "På CNBC Power Lunch 9. desember kalte han hevingen på 25 basispunkter en politisk feil. Fed ser vekst og inflasjon for lineært og overser stigende CDS. Kilde: CNBC-klipp og hans egen post på X, ikke transkribert her.",
+            "tall": "25 bp",
+            "tidshorisont": "9. desember 2026",
+            "sitat": "this hike is a policy mistake",
+            "tid_sek": 0,
+            "forhold": "nytt",
+            "gjelder_krav": "fed_des"
+          },
+          {
+            "tema": "Kreditt og CDS",
+            "pastand": "CDS har steget siden 10-årsrenten toppet 23. oktober. AA-spreader er nå verre enn BBB for første gang han kjenner til, fordi hyperskalerne fortsatt har høy rating. CCC og lavere har ikke fått noen lettelse i oppgangen. Han venter nedgraderinger.",
+            "tall": "",
+            "tidshorisont": "nå",
+            "sitat": "credit spreads for the first time in history as far as I can see",
+            "tid_sek": 117,
+            "forhold": "bekrefter",
+            "gjelder_krav": "ai_cds"
+          },
+          {
+            "tema": "Én kjøper igjen",
+            "pastand": "Gjeld tatt opp i 2020 og 2021 med fem til sju års løpetid må nå refinansieres, samtidig som AI krever mye kapital. Det finnes ikke nok kjøpere av gjelden. Bare staten via Fed er igjen. Selskaper som utsteder aksjer forbereder seg på uvær.",
+            "tall": "5 til 7 års løpetid",
+            "tidshorisont": "nå",
+            "sitat": "there is no longer anybody left to buy the debt except for one entity",
+            "tid_sek": 270,
+            "forhold": "bekrefter",
+            "gjelder_krav": "qe"
+          },
+          {
+            "tema": "VIX og flyter",
+            "pastand": "VIX falt fra 40 til under 19 på åtte handelsdager, noe som normalt tar over hundre. Det skyldes strukturelt volatilitetstilbud før desemberforfallet, ikke at stresset er borte. At markedet likevel ikke steg mer er et rødt flagg. Flytene er sterkest til VIX-forfallet 16. desember, kanskje til 18. eller 21.",
+            "tall": "VIX fra 40 til under 19",
+            "tidshorisont": "til 16. til 21. desember 2026",
+            "sitat": "that is a structural V compression that's not going away till the Wednesday of DOPEX",
+            "tid_sek": 332,
+            "forhold": "bekrefter",
+            "gjelder_krav": "spx"
+          },
+          {
+            "tema": "Etter forfallet",
+            "pastand": "Etter forfallet ventet han et kraftig motrally hvis Fed var dueaktig, og deretter nytt fall sent i desember eller tidlig i januar. Var Fed ikke dueaktig, kunne fallet komme raskere.",
+            "tall": "",
+            "tidshorisont": "slutten av desember 2026 til januar 2027",
+            "sitat": "If I'm wrong, this could accelerate",
+            "tid_sek": 793,
+            "forhold": "bekrefter",
+            "gjelder_krav": "spx"
+          },
+          {
+            "tema": "Administrasjonen og Nvidia",
+            "pastand": "Helgen før møtet kom Trumps angrep på Fed, beroligende ord om krypto fra Musk og en uttalelse fra justisministeren om Nvidia-sjefen. Karsan ser det som et forsøk på å støtte markedet, som ikke virket. Nvidia var den siste finansieringskilden for AI.",
+            "tall": "",
+            "tidshorisont": "desember 2026",
+            "sitat": "That is an orchestrated campaign to underpin the market.",
+            "tid_sek": 209,
+            "forhold": "nytt",
+            "gjelder_krav": ""
+          }
+        ],
+        "forslag": [
+          {
+            "hva": "Legg til i forklaringen på signalet Ingen Fed-heving i desember at Karsan 8. desember ventet en heving med mild melding eller ingen heving, og at han etter hevingen kalte den en politisk feil. Signalet beholdes og måler hans opprinnelige påstand fra oktober",
+            "begrunnelse": "Signalet blir brutt når FRED oppdaterer øvre Fed-mål, og leseren bør se hvordan han selv har endret og forklart påstanden"
+          },
+          {
+            "hva": "Endre kontrollpunktet for S&P fra 18. til 16. desember (VIX-forfallet), med 18. og 21. som mulig forlengelse",
+            "begrunnelse": "I klippene fra 4. og 8. desember peker han på 16. desember som toppen for flytene"
+          },
+          {
+            "hva": "Legg til i forklaringen på kredittspreader at Karsan peker på at AA-spreader er verre enn BBB og at CCC ikke har fått lettelse. HY OAS og OFR viser fortsatt lite stress",
+            "begrunnelse": "Han gir et konkret, etterprøvbart mål, og det er et motargument vi allerede viser"
+          }
+        ]
+      },
+      "analyzed_at": "2026-12-10T11:12:03Z",
+      "model": "Claude i Claude Code (manuell analyse)",
+      "transcript_source": "YouTube, automatisk teksting lest i nettleser (tre klipp fra tastylive)",
+      "transcript_url": "https://www.youtube.com/watch?v=2CgqZiid0o4",
+      "display_title": "tasty Crumbs og Overtime med Cem Karsan, 8. til 10. desember 2026 (tre klipp)",
+      "display_link": "https://www.youtube.com/watch?v=2CgqZiid0o4"
     }
   },
-  "generated": "2026-12-10T09:49:37Z"
+  "generated": "2026-12-10T11:08:52Z"
 }

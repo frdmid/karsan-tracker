@@ -2,6 +2,10 @@
 
 Nyeste øverst. Hver endring: dato, hva, hvorfor.
 
+## 2026-12-10
+
+* Nye Karsan-uttalelser analysert via YouTube: tasty GUESTS 4. des. (4 påstander, 1 forslag) og tre tastylive-klipp 8. til 10. des. samlet (lagt inn manuelt, 8 påstander, 3 forslag). CNBC-intervjuet 9. des. ("policy mistake") er tatt med som påstand med kilde i CNBC og Karsans post på X, uten transkripsjon fordi CNBC stenger for nettleseren. Hovedpunkter: før Fed-møtet ventet han en heving med mild melding eller ingen heving; Fed hevet og signaliserte flere hevinger i 2027; etterpå kaller han hevingen en politisk feil og et spill for troverdighet før stor QE om seks til ni måneder. Flytene topper til VIX-forfallet 16. desember. Ingen forslag lagt inn før Frode godkjenner. Fortsatt uten transkripsjon: tasty GUESTS 30. okt., 13. og 27. nov., tasty Crumbs 21. sep., David Lin 24. nov., Natalie Brunell 4. des.
+
 ## 2026-11-20
 
 * GitHub-handlingene oppdatert til versjoner som kjører på Node.js 24 (Frodes ønske), fordi GitHub varslet at Node.js 20 er utfaset: checkout v5, setup-python v6, setup-node v5, configure-pages v6, upload-pages-artifact v5 og deploy-pages v5. Ingen endring i hva jobbene gjør. upload-pages-artifact tar ikke med filer som starter med punktum, og siden har ingen slike.
