@@ -118,6 +118,18 @@
       "display_title": "tasty Crumbs og Overtime med Cem Karsan, 8. til 10. desember 2026 (tre klipp)",
       "display_link": "https://www.youtube.com/watch?v=2CgqZiid0o4"
     },
+    "8f1cde7f20f1": {
+      "id": "8f1cde7f20f1",
+      "date": "2026-12-10",
+      "show": "Benjamin Cowen - Bitcoin & Crypto Market Analysis",
+      "title": "Cem Karsan: An Opportunity is Coming -  Fireside Chat with David Lin - ITC Conference 2026",
+      "link": "https://podcasts.apple.com/us/podcast/cem-karsan-an-opportunity-is-coming-fireside-chat/id6816339268?i=1000807058956&uo=4",
+      "audio": "https://traffic.megaphone.fm/ATAAA3785000810.mp3",
+      "minutes": 57,
+      "collection_id": 6816339268,
+      "transcript_status": "mangler",
+      "message": "Ingen transkripsjon i feeden. Lydtranskribering er av (TRANSCRIBE_AUDIO)."
+    },
     "242c7d67c1a8": {
       "id": "242c7d67c1a8",
       "date": "2026-12-04",
@@ -204,9 +216,9 @@
       "date": "2026-11-27",
       "show": "The tastylive network",
       "title": "tasty GUESTS - November 27, 2026 - Cem Karsan",
-      "link": "https://podcasts.apple.com/us/podcast/tasty-guests-november-27-2026-cem-karsan/id496019927?i=1000805136746&uo=4",
-      "audio": "https://feeds.tastylive.com/media/v0hKxiaV/v0hKxiaV.mp3",
-      "minutes": 16,
+      "link": "https://podcasts.apple.com/us/podcast/tasty-guests-november-27-2026-cem-karsan/id496019927?i=1000805136437&uo=4",
+      "audio": "https://feeds.tastylive.com/media/GFvhYRfi/GFvhYRfi.mp4",
+      "minutes": 15,
       "collection_id": 496019927,
       "transcript_status": "mangler",
       "message": "Ingen transkripsjon i feeden. Lydtranskribering er av (TRANSCRIBE_AUDIO)."
@@ -2298,5 +2310,5 @@
       "collection_id": 1128955736
     }
   },
-  "generated": "2026-12-11T23:45:53Z"
+  "generated": "2026-12-12T14:58:01Z"
 }
