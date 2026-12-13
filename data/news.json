@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-12T14:57:55Z",
+  "generated": "2026-12-13T06:03:42Z",
   "sources": {
     "karsan_Google News": "https://news.google.com/rss/search?q=%22Cem+Karsan%22+when%3A14d&hl=en-US&gl=US&ceid=US%3Aen",
     "karsan_Apple Podcasts": "https://itunes.apple.com/search?term=Cem+Karsan&entity=podcastEpisode&limit=50",
@@ -56,6 +56,13 @@
       "link": "https://podcasts.apple.com/us/podcast/cem-karsan-an-opportunity-is-coming-fireside-chat/id6816339268?i=1000807058956&uo=4",
       "kind": "podcast",
       "description": "Investing Through the Cycles 2026The ITC Conference came to Miami on November 20–22, 2026. Thank you to everyone who joined us.Cem Karsan: Fireside Chat with David LinFollow Cem Karsan: https://x.com/jam_croissantFollow David Lin: https://x.com/davidlin_TVBenjamin Cowen: https://x.com/benjamincowenFollow Dana Howell: https://x.com/thedanahowellSign up to receive notifications for the next ITC conference:https://www.benjamincowen.com/conference#updates0:00 Introducing Cem Karson and David Lin1:10 Long-term cycles, inequality, and populism3:06 Supply-side era since 19825:10 Millennials gaining p"
+    },
+    {
+      "date": "2026-12-09",
+      "title": "tasty GUESTS Todd Stankiewicz",
+      "source": "tastylive",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNZEl6ZjROMHRabUlIdk5wajNCLVRGQU9KRUo5MmFqRHZ1OU55X0pERjJtS2ZOa0xJQXhpMnUxOUxHd3lhNEVwYzZwLWdrcTZGVzlKRm5EdU9jT1JRalRVbWxPRk1IZldqbEdXYmRiNnpQVG92bktrTUlUVllxdE8xUm8xczhXcVJDOXVHWDM5TnR0YkxWTkVEYmp3?oc=5",
+      "kind": "nyhet"
     },
     {
       "date": "2026-12-09",
@@ -654,17 +661,17 @@
       "link": "https://podcasts.apple.com/us/podcast/cem-karsan-the-big-print-is-coming-and-the/id1569130932?i=1000793460008&uo=4",
       "kind": "podcast",
       "description": "Cem Karsan is back with some big calls. He thinks the U.S. has boxed itself in so badly that the only way out is for the government to start printing money and buying stocks directly, and he doesn't think we're waiting years for it. He also walks through why a market crash has to come first, when he expects it, and where Bitcoin lands in all of this. How a handful of stocks hold up the entire S&P, and what happens to the other 94% if they crackWhy he says this year's earnings growth is just the market counting its own gains twiceHow a two-month rally created five times more money than everythi"
-    },
-    {
-      "date": "2026-10-06",
-      "title": "Cem Karsan: The AI Earnings Boom Is an Accounting Loop That Breaks When the Market Falls",
-      "source": "BigGo Finance",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5YZThReXVSeUpDU0pSVlhkb0VmMlBianRRVFlpZ0JFWlJZWmZZd1A2OHc5U014ZExyaFdwTWlBaWh4S1JPYlVsMWc2UDNtQW5mcTl2eThfZ2ZLMTQ?oc=5",
-      "kind": "nyhet"
     }
   ],
   "topics": {
     "rente10": [
+      {
+        "date": "2026-12-12",
+        "title": "U.S. 10-Year Treasury Yield Falls Below Sept. 15 Level at 4.90%",
+        "source": "www.tokenpost.com",
+        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE13VWx0WjV1VEhPbUlQRUVIeTZ5RUZ2OUVOTVZoUHRja0E3SlFwWXhjV2wxMUx0UXdmalEyc3RGeU8zdFFjaXNRLWpjR3pkNEpLTmtXdHpQT0tCUQ?oc=5",
+        "kind": "nyhet"
+      },
       {
         "date": "2026-12-12",
         "title": "Treasury Rates Today: December 11, 2026",
@@ -719,6 +726,27 @@
         "title": "Stocks Sold, Bonds Bought Amid AI Investment Jitters: 3- and 10-Year Treasury Yield Gap Shrinks to Narrowest in 2 Years and 4 Months",
         "source": "news.sbs.co.kr",
         "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE53b3Q4ejFod2U0WkVLbjcwTjRVeGNaNzNZYTRPVGFzalczTDI3ODYtM2lKZm81R1NuUkNTTmhIamVzQnh3VDdIaVhJZHU3MkIxQlBzMkFrZDZ6TkVGRmNuX202QUNfZw?oc=5",
+        "kind": "nyhet"
+      },
+      {
+        "date": "2026-12-11",
+        "title": "Stocks Sold, Bonds Bought Amid AI Investment Jitters: 3- and 10-Year Treasury Yield Gap Shrinks to Narrowest in 2 Years and 4 Months",
+        "source": "news.sbs.co.kr",
+        "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1BT2VDT3Voam01bnFudUZsWFJUWEl1M3ktaUZIbkd1M0V1MTJwblljTmlRazYxVTBOeGFlQVpmMnFfNWVZeW1nOF8yVkJpd21OZ21KU2JyTFY3WXNiUldZNFAteTFXZHYwQkVVNFRR?oc=5",
+        "kind": "nyhet"
+      },
+      {
+        "date": "2026-12-11",
+        "title": "Stock market mixed even as inflation worries linger",
+        "source": "TradingView",
+        "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNY21KU3BVcDl2YmV1YVQwYmQtUzh1TjlFNUhRZm1Sa2hJblpCbXpVQkdORDd3X1lnbWxVNHJKY1VMR1FtMXRrR1cyU3hlX19ZSWhHTnJSZHZQUjczU3FWSnlSNUd3TGgxTFRXNXRCVHRpcHlyeDJWN19ERTBDa0ktejZEdjM2T2gtM2lhcWpJZGkzbkR6a2xWaG1RNDEya1Q4NG8ycVViMlFVNUhrRTM2SFFCVFg?oc=5",
+        "kind": "nyhet"
+      },
+      {
+        "date": "2026-12-11",
+        "title": "Stock futures drop as inflation worries resurface",
+        "source": "TradingView",
+        "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQSVMtUjZnQndCc19PR0JaNnhHRzBob1dtZE9TSVlIaXAwbkxaVHpaR3M4T3dwN1k0MU5kbE9XcnR0eXpnYTdLMkRicGhWWkZkbUhqM2x5UTVKMlNZdmExc3htWkhSTV9fLVNOVmhqbjBOeC1LSkhXZW9LTERXc2Q4WmRiQk1VdkNlNlQ5WmZ3OWdEbHRETGhYTTRYV3Yzc0hEamZGMkFCSWlzc2tscGJPTE9R?oc=5",
         "kind": "nyhet"
       },
       {
@@ -916,42 +944,14 @@
         "source": "IndexBox",
         "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQbDJNbUQ1cmUtZERMQm94ekh2NEltckVnTWtnSzdlM3JQZnhpTUw1TmVTVmhyRUlYd1VvYmVQR2piemxnVS1qc0dOSkQ2M0VNTUtxMm80ZElWRXlNbkNqVzNGSGp2VDA3U2FhbEV1OF9GQ3FiQmh2blhFeUpZdTZyanVqVDU2LUFtd1JiSnE0aw?oc=5",
         "kind": "nyhet"
-      },
-      {
-        "date": "2026-12-08",
-        "title": "10-Year Treasury Yield Tops 5% as Stocks Slide in Fourth Quarter",
-        "source": "JournalArta",
-        "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPUDh6MlVfSVRrdXlrX1pzMmRyVkZTWTk1bVRKRFZ0d2w4WVRPeGJ0SFlqTEVZSmRLcEJMWXI4elNGSDM5RkxTWExuS3Njb3pUU2Y0S2k4TUFOazRBQXNhbW9vLW1mN3dhTXlNZ05nZnVxUlhaNDFoV2phUVR3TzExLVU0YmRBSWRoQi04emc4NmVScWhzd0FHSWxFNA?oc=5",
-        "kind": "nyhet"
-      },
-      {
-        "date": "2026-12-08",
-        "title": "10-Year Treasury Yield Holds at 5.01% Ahead of the Fed Decision",
-        "source": "24/7 Wall St.",
-        "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOSS1sRm0xVmFfcTV6QkZWZGh5bjhTakp0ajlKVGZrbVpqLTNNMVRzSURfLU41NFY3bkhaR1g0SFVGT2QxZWM5VUZIMlIwa2dKRm1kRXB0VTAzNDhQZmo4aGZ4ZUZPbTJMMWZKVUYtRVJEUlZDck1wSlJySm1wTU1NVWF2andGRWxSQUR0d0NrT1I1dzNGWllzelNxWWFuM2w5VnJVZUdOcGdES21sdjhqNEc5dWQ1aS1BNkVjUFJ4Wk9KVjF2a2tz?oc=5",
-        "kind": "nyhet"
-      },
-      {
-        "date": "2026-12-08",
-        "title": "10-Year Treasury Yield Breaks Above 5% as Fed Rate Hike Appears All but Certain",
-        "source": "BigGo Finance",
-        "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1MSHlRWUV5V21KTDdXa1NfeTljUXpzbEZMdVZraGlaN0R0X1JDOFh1eEZkTFlIWHhsLXMwSjRmVGRhUnVONC13SUk5aEhSOHRtWUxsUEZQVGxucEt2TjIwZGFEdHUxdW1WVFgxTDR3ZU5Hd2lPalE?oc=5",
-        "kind": "nyhet"
-      },
-      {
-        "date": "2026-12-07",
-        "title": "Wall Street falls as Tesla drops 8% after ending SpaceX acquisition talks",
-        "source": "TradingView",
-        "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPb09lTFFtWTNNR04tS1JkRDltU2VZZW5vY050alhjZTU3d2xYM1Y0OVRtRTNyRXVmUDgyQmdMa25BSFRFVWpadUlILVc5R2lhTXMxR0ppUWtCN3BSZk00c1J2VTBhOTZ2V0IyY0hIT3U3dGlUb0lvemlzeGg2YlhCbXNCNGRIcEFjSmZXcnN5SXdUU2NLMU0ySk93bWNCUHJDc3dGWHUxMHhqWmtLNjdMdVBpMHMxWTY1UVJXNXVzUEJVOXc1clJoM2FtMDJSNE1z?oc=5",
-        "kind": "nyhet"
       }
     ],
     "spx": [
       {
         "date": "2026-12-12",
-        "title": "Nasdaq, S&P 500 end higher with pause in tech selling, decline in oil",
-        "source": "Reuters",
-        "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPRzJiWG9BSUExTUhDVHpHZDVkR05DYmk1TEppdVV4X01yb0FFMDVZSkQ0ME9kUGduUzZZX0o3dF80RUZTWmhMUGJOMTlabWJFM1kzQk9NTm9QN1NJb3kwVld4M0RudXd1X3ZnaXRFWnVfRmh0MjlIdGNzSlREWnRJWEl1RjIwUi1MYVlBQ0dOaXlpX3YzbEJpcTBJNzBOX3BCSUNEbUEwY0NuM053UG1R?oc=5",
+        "title": "Why Are Nasdaq, Dow, S&P 500 Futures Falling Despite Cooler Inflation?",
+        "source": "Stocktwits",
+        "link": "https://news.google.com/rss/articles/CBMipwJBVV95cUxPQmV4N0lUMldUMDkyckxqMkQ4b0YwMWRqTUpxNnAyZDlpNkw2czNZQWdVa1JQT0dpS1BYUXVJYzVEemVaVjhZTXlGaUYxSzZhZ1pCUGpkWGpxakVWT3Z3Vi1JY3FvNVdDZl9UQkZWd3ptVGFrV2owTUtYZFNrbDU0M2NTYmxCb1RDbkx1bUc3RWM2aFN0Mkp3WWhVS2VkT3lXYlF4cUdkQ0FJQzM3c0ZiQnpId3FOWGpnSWkwelZsUGpRcE9vM1Vrd0tjS1E0Yk9xd1d3cUtyWmRUY2dYdXhvV1FiRlYwUkkxOUVFMHdNdGFVV3ROVzJqSm1yelhaQVF2dTdsNVNYRVhEYzhWbzduZ05NU0gyUUIxbk82eFF5YXJzUXJQMnFJ?oc=5",
         "kind": "nyhet"
       },
       {
@@ -959,6 +959,13 @@
         "title": "If the Stock Market’s Correction Turns Into a Crash, History Says This Sector Is the Place to Be",
         "source": "Nasdaq",
         "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOMkJWR1NmS2FINXlTRklnRTVycjE1amcxNFptYXFBclhWdVZ4MUNic085Q1o1NnpiaUs0SXBxQkZBNUdKMlo5M2Zlb2FqTkQwVzRkVkExSXRoUld5cFlhMFJFZkgzVmI4ZXBlSEdGdXpWNDJ3RzI4NElpVEZDX3hITDl1TGgyeW9JcEJ1Y183QldvN1N4ZXB1OWVLdHpfNWhpQ1E?oc=5",
+        "kind": "nyhet"
+      },
+      {
+        "date": "2026-12-12",
+        "title": "Bank of America names the ‘Cloud 9 haven’ stocks that are collectively up 23% this year — nearly 8x the S&P 500",
+        "source": "MoneyWise.com",
+        "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQYnlqOEFHMDN5ek9iOGNMUjJqdU1NeUItOFZ0YUwtU2dDMTF6bW5KclJ2QlpwSm0zWmRKWGVoSzJRc21abm1DbERIaktaVUt0b2FidUFWRDFQRGVHWHJIbXFGU3NGMzNSYlRQOWR2UENGRVpCTmJuU3lVTE1EdmhPX3NGSml5d3B4T3c?oc=5",
         "kind": "nyhet"
       },
       {
@@ -973,6 +980,13 @@
         "title": "Will a Bear Market Begin in 2027? History Has Good and Bad News for Investors.",
         "source": "The Globe and Mail",
         "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQdHpnaFIxMjNOd0xGMnRoVEd3R0hBdUxabUJ1QlU1S2ZiT2tROUNYaFBvaFhLbnUxclhaU3dVNDVaX2NhUkNiRUJCSVUyRUNoakdTNHR6NUsxaC12bVZKdmxnQ1plUC03TFdSUU9jYzJIQmVvUWpVazl4ZUljcjU3UHNVVXU0RHE4YkhIaGx3UVJkdzI1RzlDVzJBV29jZ09aOFQwdmFsbVpEYmozc01ZYVg1ZUJJRWhuc1JqMUZhcmM1bmZ4MzIxX1g0Q0VZbFZ2aERaM21taFVhOHZNMUlpSWFZcnFlZE0yLXpPeDR4LXRuRnhs?oc=5",
+        "kind": "nyhet"
+      },
+      {
+        "date": "2026-12-11",
+        "title": "Will a Bear Market Begin in 2027? History Has Good and Bad News for Investors.",
+        "source": "Nasdaq",
+        "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQM2djajB5RXN3bTVmN2djbVJsM1lqMUdRVExEYXRUWlVJQVd4VDljYXVMR3lMZ0ljbFJpd3BVV3hvYzFzTzNDVFRVV1RveUFLUnBoYjJ5MkNZN0pUSTV3X2xvbTF3aUlBYlNPd2tsSzhmdlA3YW9XcEhhaHAzT2dUWTVYczJvQlRBakZfdzM1d2RnZWhyanQwWmJjMGtqLXdT?oc=5",
         "kind": "nyhet"
       },
       {
@@ -1089,6 +1103,13 @@
       },
       {
         "date": "2026-12-11",
+        "title": "S&P 500 and Dow Suffer Worst Selloff in Weeks as Inflation Fears Return",
+        "source": "Yahoo Finance",
+        "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPTmlPZHNLYXJkTmtZbDBjbFhTVXRseXg0dHBWREgyazYyYm1pMkR0YTktbnR2NVdPZ3ZobXNoX3ppOE9KTmlEa3ZOaF9DWmNuaE9faUpRV1V5TnNueGQwWWZhS1A2SUVrUWQxai1PRUpMMlctUUNCbG81T2R4ZXBBUGJBd201VGxVcGhsNjNHVjM?oc=5",
+        "kind": "nyhet"
+      },
+      {
+        "date": "2026-12-11",
         "title": "Prediction: A Stock Market Crash Is Coming in 2027. Here's What Investors Should Do, According to History.",
         "source": "The Motley Fool",
         "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQQjg2Q2JlaFpXTVNZaVlnTnNPLWdXV3lmaGZCcWl1QVd6WUZKN0NVUGg5N013YXIyNDg3b3pqdkFFYlFLcXBrbVJJcm5WZ280ZG5vbFRKbDFUckEtMzlaZXQ0Q2hpWmpBMXlHRTJwenB1d3puOGU4TkNfZmNyV050YnFuMEhZTmg1T2IzVGhVVzRIcUJPYjlsa2l0X2M0MWgta0RDVEV5aGlZX0pMX1VZUGVYTkIzYldheW1mbQ?oc=5",
@@ -1096,9 +1117,16 @@
       },
       {
         "date": "2026-12-11",
-        "title": "Nvidia leads stock market sell-off, wiping $1.9 trillion off Wall Street",
-        "source": "Yahoo Finance",
-        "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQckNmRHB3c2p3YzNfdHg4Q2NWUVRXZml6MHg4dFRTMGxXYi1FQ1NNeHhWY2VLamx0ZUFua0lDalNjZGJuSFZKM1QzMXpXb2NXVWlxcktBRENrQl92N3RtQUVjM01kcGpKNF81Y0ozYUZ5d1RkRzRZRmo0cDN6TVFianNzRGZpRHJaeDRlbkNjcDJZSFRpb0o0Tzhwc0dsQTdJejkxbnJFYnNiRHJaQkNTUGphbnJVNkVjVmwtRDZfVXoySWI4Y2JjSkJjNFhTSjRtR2pjNXp5SVlsOHpM?oc=5",
+        "title": "Nasdaq, S&P 500 end higher with pause in tech selling, decline in oil By Reuters",
+        "source": "Investing.com",
+        "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQMGZEa2g1a0k5dmtEWU0xWUc2aENrS0hINXdyZi1FWnZVOHpSUUlfYnVUV2tYZFYtUVdlS2RMc1hLYkRBM2JyWW5lZ3dZV1NFOFU4MTFaRHozM3ZxQWhTbDdFaUYza3habGR1NGs2REVBMmd5WHBtekppeDUzNUw3cVh3UEF5Ym5ITHZhX2lqM2xUaWRJSG84clIwaVBWOURyNWFxUTBCaTdxWnRYV0cwRnIwTno5VGM?oc=5",
+        "kind": "nyhet"
+      },
+      {
+        "date": "2026-12-11",
+        "title": "Nasdaq, S&P 500 end higher with pause in tech selling, decline in oil",
+        "source": "Reuters",
+        "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPRzJiWG9BSUExTUhDVHpHZDVkR05DYmk1TEppdVV4X01yb0FFMDVZSkQ0ME9kUGduUzZZX0o3dF80RUZTWmhMUGJOMTlabWJFM1kzQk9NTm9QN1NJb3kwVld4M0RudXd1X3ZnaXRFWnVfRmh0MjlIdGNzSlREWnRJWEl1RjIwUi1MYVlBQ0dOaXlpX3YzbEJpcTBJNzBOX3BCSUNEbUEwY0NuM053UG1R?oc=5",
         "kind": "nyhet"
       },
       {
@@ -1198,37 +1226,16 @@
         "source": "The Garden Island",
         "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOUXgxcW5RdmJSaUFrWEQzMEZxaTVrV3J2ZV9fWFd3N2Y0Y0hTX3kzUWZyOXNZdUJxVUo2Vk5fdkpwQ0JRRmdtSGh0NDZlVTBSanVObUZtd2hfemJjZ2JZNVFjTzZPNGNMREFLU3UzVXpHaG5hbHZ5VnJPNE9YYUV0a0JMNzRNMktmbGFPZ3FETUgySXBmY1I1Yk5fRUIwbU1Wemt3LQ?oc=5",
         "kind": "nyhet"
-      },
-      {
-        "date": "2026-12-11",
-        "title": "A market correction looks different once the paychecks stop",
-        "source": "KMVU FOX 26 Medford",
-        "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNZjdzQ1BzTmdpa3VQbm5QRThteW9wdm9YTnFBVXd1cGFYVktlZTl3d0NxUVFPa3N3LXFYbGxTLWZlYW1wbEdtMXprQXZReEx3NTRITnNCVDljWXN5ZzVnMzJfRXdjT245em9pS2pKVXdYMFNtMDBHbkxfSG14aVhidURCcmxTUW9ENklBOTdqdWFRZ1FBOHZfQS1KSUtHNmVPS2V2Z19fa1BjZEgzRlFCVHIxQnRwUTRpVm9qaU45Q19HdU81VWY1X0RRa1BHSnAxenA5MTEyOVZ2YVU?oc=5",
-        "kind": "nyhet"
-      },
-      {
-        "date": "2026-12-11",
-        "title": "A Bear Market Is a 20% Drop That Has Always Ended – Keep Investing",
-        "source": "Money Crashers",
-        "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1nRDRwdEtHQjQwOUV2WTRsZVktdWs4SlZfWXF0Y1huSld0UkZuMm0yQUpRTjItSzVhckoxSHhfS3RrUTM2c0Fkb3Awa2ZGaV9BT19uQUtxbWYxdjNwMHh2QkNxTDVzZHhw?oc=5",
-        "kind": "nyhet"
-      },
-      {
-        "date": "2026-12-11",
-        "title": "4 of the Last 5 Corrections Got Worse From Here. One Level Decides This One",
-        "source": "FinanceFeeds",
-        "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPb3NSeGRVcWhWSzZOaDZPdkFubUZrWEVHTWJuM3d1NkRWSWRaaVJCd2ZVdkQwMmRvblJNaHRvLXlWMkN5d0tBN2wzVmk5enVoZEpZZzQ0TXVBUHdKOUpDS3ZfUE94MnE5UlA2WmdJVjlrR0xMRDFEMXVYNkxLbGZZazZTRFJsU2NjSjVYY3ZSTQ?oc=5",
-        "kind": "nyhet"
-      },
-      {
-        "date": "2026-12-10",
-        "title": "Why Is the Stock Market Down Today? CPI Matched Forecasts and the Dow Still Lost 1,200 Points",
-        "source": "FinanceFeeds",
-        "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOQnpiMHZYdEozZ3FDUzZnemhYNjQ3NHhPY0lvNGgxaTFvaEVMSkEzZE96R3Q5SDR0dlpYamRINlhIQS1yS3hNd043YlJrY3B2X1FENV9Pc2dFb09sTnMwT2c0UjZudFJITzJYcEFfdnVkREllWkpTR2VfVXNMOTRqLVNZMk5sc0E?oc=5",
-        "kind": "nyhet"
       }
     ],
     "qe": [
+      {
+        "date": "2026-12-13",
+        "title": "With US bank reserves rising by nearly $87 billion, how will gold and silver prices fluctuate?",
+        "source": "Vietnam.vn",
+        "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNWm5ETTZjdDJ1NllFMURCbE9YbnY3QVo0UGp6MS1Iby1pMG5sY285bm0zLXZNRWdYS0EzUDdmU2dDX0JpaUZxdnVmNUJYbi1WQmNTRlFweUExRi01bmM3SWtnNHY0bUNubElmZnlzZmlzRGhqZWZtVXUtM3ZPQVRYZ2dIei1hd0Y5eG5KREZLdFdiRVl5UUhwNTZBQjc?oc=5",
+        "kind": "nyhet"
+      },
       {
         "date": "2026-12-12",
         "title": "Federal Reserve Schedules Billions in Treasury Purchases to Add Liquidity to Financial System",
@@ -1238,9 +1245,23 @@
       },
       {
         "date": "2026-12-12",
+        "title": "Arthur Hayes Says the Fed Is Printing Money Again by Buying $10 Billion in Treasury Bills. Is That Good for Bitcoin?",
+        "source": "24/7 Wall St.",
+        "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOaUJUNHBqNExDUnJOZm9pMVkwTGhQX2RERGRfTlBFLW96b21vZXRyTS1nREEzQzZqbXotSlFESXJzb21nMFN0YWE5d25KbW8zUy1Velh1NG0zZElwS3dTcnNHSmJKd3AxVnFURHYwczQ4OEQ4Y3kzVGJVSUQ2YUVkRDhTVnZNVlRrbUpDOTZWYkM2N09xdXQtcHhsT1VoRUVKRVBCMHdFQlhVVEhSVjlZWjhJV3NmbFRzcThDMkpZdXRCZjNUemdrQzh4LVlMWUhVclk3WjdWSHBJVmU3NWFrV3dCdFE4QTRRUXZ0OExQV0NSbTY1WTVlV2lqYmQ5WFgtbmc?oc=5",
+        "kind": "nyhet"
+      },
+      {
+        "date": "2026-12-12",
         "title": "Arthur Hayes Loads Up On UNI, HYPE, ENA And ZEC After Fed's $10B Treasury Bill Move",
         "source": "TradingView",
         "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPVDZGeW9XNWR1VVY1UWlYQzhPMDdMellGWVltNF9lTldwN25uMS1NTHc0ek9XX1Z2amY4Vi01c1dtc0xJWWFJX0VmX0ZnWE9rUlB2WUZna1g2T1VXcDZDbkgyWTZRU0hOWXpjbnFFUXdpc0lCVnk3MHpQMFVkS09za3llZnBsbDVhNVBPaGM3b2steXBYWXJYcTFUVUQyWjFYaTdTRjhFNkZqLU9QbWxDOHk5WnJqNW5tUExOdFhremJKdGlZT3EwcXNJblBXYUV4aEpGWno2S3Q?oc=5",
+        "kind": "nyhet"
+      },
+      {
+        "date": "2026-12-12",
+        "title": "Arthur Hayes Deploys $1.01M Into HYPE, UNI, ENA, ZEC After Fed Resumes $10B Bill Buying",
+        "source": "OneBullEx",
+        "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOMHdMdmFlVDg4UUQySmFfb1U3MjBCeWIwWFpqWGVwb3VXbXJQZEZ2M2dXRWhXSHhpVmVDX3QtTV9zQXpTdjFNSGhfTVFLTGFFaDlPbTJlNVRVeVhjQVF6MG9OUzFYcTVsTkFVMFZtOEJVaVhGWFNIY1JVMExxQ0twcnhPTExnbDJKSjdoNjZIeWR6OVlxbnFENlVycDNseVJRN2FOem9KRnhKR0N3ZG9FTHBlVHZHbS14UklqMGZ3VQ?oc=5",
         "kind": "nyhet"
       },
       {
@@ -1266,6 +1287,13 @@
       },
       {
         "date": "2026-12-11",
+        "title": "NY Fed to restart reserve management purchases",
+        "source": "NewsBreak: Local News & Alerts",
+        "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOSVNITTJET3NmT3RObVR2bFluZHdsM1dVYTBCNG9YR01UZVRpcFZPaGY5cDdvRjR4MXR3a0VNY0RFOHR1NTZvVGs5b3V5bUlVeUsxNUE5a3dKcFJ6OXMxU3BDUjhPR2VERzZnNmFJZWVVQmpNSF9hWlhjd1A2V0gzaTRkNW1NOV8wWmFsQ2lVX1NqNTBON0JtcHliVnBCRk56MV9z?oc=5",
+        "kind": "nyhet"
+      },
+      {
+        "date": "2026-12-11",
         "title": "Fed Resumes Treasury Bill Purchases: $10B in Reserve Management Purchases - News and Statistics",
         "source": "IndexBox",
         "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNU1c5MjBSd1FqU0JmOE0yU2QzX01sLVNISHhfZXhVajFUZV9NRjNOYlI2aGY3SWZ0WXZfYUR3WnhSNFlQT0U5MzhVS1JrYlpSNkZTZ1lvbzhiQ1JDSVNFczJGenlqNmFRNUNuR0hkeHQ4bGxlV1N3alUxVkVrN1dvYlpINnpILXBFZHhjM1lOeGh0R3FSVnBYLUQ1NDBLRHFnMWw2akVMdFRoSUwzRGJLR0ln?oc=5",
@@ -1287,6 +1315,13 @@
       },
       {
         "date": "2026-12-10",
+        "title": "US Federal Reserve weighs $200 billion Treasury bill purchases amid balance sheet reduction plans",
+        "source": "Dailyhunt",
+        "link": "https://news.google.com/rss/articles/CBMimgJBVV95cUxNckRZcllQTkl2TDk4QjhrX2J4c1Vsek9NMTI1eTRPRTFxcTk2T3NfRXZGbkx0Y3MyMndmWDZaRF85RFdEc1lHbnZDd1FaYVFDMDZTbi0tMS03cUI4TGNXTE1LblR0Wld4NzhaQ0s1OGxCVlpLQzVnUEowT2laNVU3dG5wMFZaeWJabW9PYUtGX3R5WVlVdXFJMmRYbmtQZG1CZDk3aFdCbDNzRHZmdEY5b2k1T3ZYQURYU1lGVHFkRGMzREZLY3FaU3BnZ1pkYThWWFYyV283VTU2aFcyVlVVUjh5ck1tejlFZ09rckI3TERJVEgzYXpaWE1jeGFIMGdoOVRKRTN1TzVSbzdybEw5MmlveVkxRG9UMUE?oc=5",
+        "kind": "nyhet"
+      },
+      {
+        "date": "2026-12-10",
         "title": "U.S. Fed weekly balance sheet",
         "source": "TradingView",
         "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPaFdlc0pIUlVyR25iTUdUenJqeW9Vc1lIMXJZc21SSFJKbUI3V0VTc3RTcHc2cUhzbXRlcTk3M05jOFFJR3RJRnZKMUY3Z3o1ZE5rN1ppQTl1bkxER09KMlZMSXQ4NzRhTzZsQTVhZEJfVGNkY2FpSWpEMFJOWEpHSm9ybl9zQnJKOVhZMkhiZGEwQUx3WW5kWjdxY0hvRUZpd0RYRHFxcw?oc=5",
@@ -1304,6 +1339,13 @@
         "title": "Peter Schiff: The Fed Is Cracking Crypto Wide Open",
         "source": "SchiffGold.com",
         "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOYzUybU5XS3ZUb0NucTViR195RFhKdnM4dzlVVTQ3aDN2T0FDRm11blltaENIM3RFUlFWbWdFWHlpZV9jNV9SX2pIWndVVW5McWtoTk9Ra2Nwc1JLVDlJZWNXZHFydHRyYUdKSGpwOEhlSldzbzQ4RTBuX0RvaFdkbjJLLXA4M041SWZaN2RueTY?oc=5",
+        "kind": "nyhet"
+      },
+      {
+        "date": "2026-12-10",
+        "title": "Interest rates and monetary policy: Economic indicators",
+        "source": "The House of Commons Library",
+        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE92Wm8yQUtBUUMySFA5VHVva05qYlNhMkNTTHY5RThzOVE0VUdsZnRJOUFtYlcyODk3Y0RBWERCV2pSWXlST0xWWUpRX3B4V3JDX3k3am8wenJLcVdzTDh4MDhfM3VpUnllTW5QU19Nc3dCQQ?oc=5",
         "kind": "nyhet"
       },
       {
@@ -1465,48 +1507,6 @@
         "title": "🇺🇸 Simon Dixon: a three way fight is coming over Satoshi's Bitcoin and millions of other early coins. One camp wants to leave them alone and let quantum computers crack them, another wants to kill them off if they don't move in time, and the miners want them",
         "source": "X",
         "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5iaF9Gbkh2UWVhUUVYQzhuRk51MUtmczBiRTRaNWgwVWlBckdsNXl0M0ZkZDVYN1dhbFpXUVZxSHRMRl94M1lLQmE5dVF5U1Qza2JScFV3UjE0MkxZRG5LcENRRjBGYm8wWXZYTA?oc=5",
-        "kind": "nyhet"
-      },
-      {
-        "date": "2026-12-08",
-        "title": "Wall Street Split on Whether Fed Hikes Will Spark a Repeat of 2018 Selloff",
-        "source": "bloomingbit",
-        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE10ODk5WUVxLUI0Rk1NWDlEbGFDaE1pb3BhWUVabno2NUl5dVM1clp3Z1JKSHVJRHRvTkhkbjF6ZGlKVjRMcVpiODF0MEJRLXdHZHpfUw?oc=5",
-        "kind": "nyhet"
-      },
-      {
-        "date": "2026-12-08",
-        "title": "Morgan Stanley Turns Most Optimistic on US Stocks Since April",
-        "source": "Wisevoter",
-        "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOcjZYTXZybmFhSXRQX3BKTTdnN3hFaUFjQWtnRV9Rdk1zeDZxNzR6eUFVTTI0ekxuTklfdXpGNktkMHhtNHZ3WHMxTTNYRE9uT1RvV2tDaWN1TEhsa0txRzBGRDBmeldWSlg1bEJFeUtOem44Z0FLUzE3NnFIa0xKWFZQc0pIZTdiaTVkZ2tKQmg?oc=5",
-        "kind": "nyhet"
-      },
-      {
-        "date": "2026-12-08",
-        "title": "Morgan Stanley Sees Calmer Fed Message Lifting Stocks",
-        "source": "kaohoon international",
-        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1RNERzLW1RRFN6OGl4RF8wRWFhbmFkS21rMTFpdEtobWFLRTlGM1NUT012WUZQUXY0WnRiY0ktcVhqTFByY2g2LWdfaExCWno0VXJmMWFydjRkOVpfNGozZg?oc=5",
-        "kind": "nyhet"
-      },
-      {
-        "date": "2026-12-08",
-        "title": "Major Banks Say AI Boom Can Cushion Fed Rate Hikes",
-        "source": "Peradaban.id",
-        "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBHN3RLdVF6cWlQVXdKc2ptc2Y0YmZDYjNfS2xQbENjZmg1WnVOcDJZaVRkVmpGSWVraU83WkNKWDRwRWRoNTRjTExRcWkyZFBaUi0tWU15RG55ZW50dEdJWVdn?oc=5",
-        "kind": "nyhet"
-      },
-      {
-        "date": "2026-12-08",
-        "title": "Inflation Expectations Defy Fed’s Concerns",
-        "source": "Investing.com South Africa",
-        "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOeEFCLWViZGhaV1ZXRDFBbjJDaThkVmtIVXNDWEFwdWk0RnNXSlpwSndkV3lfR2s3bVZJNVN1V3ZqNTJfbXNUeG82SEhFQWZ6TWZoVjk4aHB4M0lvS25yZ0dZQ2M4ME5nMklLdFZrekVxV1ByNFNPVWtuYkV1S2tOWW14YmpPLTZRM0xWSG5n?oc=5",
-        "kind": "nyhet"
-      },
-      {
-        "date": "2026-12-08",
-        "title": "Inflation Expectations Defy Fed's Concerns - RIA",
-        "source": "Real Investment Advice",
-        "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPTnRsTGI0Z3RvZE85eGI1M0V1RFBRNzlPLWotS1A4Y1huQ2VCTUd5OFkyQXZtaU4zMDNmdllLamw2aTdncmJNRGR4UXVYYkxEcVg4MDRnSUFndmUwdVBIQ2lHMXNUUkduMS12a0VydHM3WXBQT2dtMWhxX0xkLXRmQ3lSTlhRMlcwb0d6OXpVbFdoSlBV?oc=5",
         "kind": "nyhet"
       }
     ],
@@ -1922,13 +1922,6 @@
     ],
     "inflasjon": [
       {
-        "date": "2026-12-12",
-        "title": "Fed's preferred gauge of inflation climbs ahead of possible rate hike",
-        "source": "ABC News - Breaking News, Latest News and Videos",
-        "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQbFd6dlZlV25JVlBjcjRXWWdYUTdqd2ZBeG1WbGI3Z1dGRjhwN0pCWEJteUN2YVBvSHFXbHl2M3VPcS05WU9TTWlQaVpZS3BVTTV1Sk1kVTNDSXQyOWlMLUJOT1ViUnhGUnM0Qkhxc3BGUlFMeUU2aHVBYy1SQTJPNVZDZUJwWkdhLUVUdWZNREdxaHI2R1BROTZlbTliVHZCVFdUWGMzaU02UdIBrwFBVV95cUxPWE1jU1l6LVdTcGhmTWp6aUROSnFNX0tsQVF2Q0FRam85VGs4SS1CNlg3VUpSRF95Y0Z1cnRzdGtGOWM0YWJLUTNhRElWVTNaQzdjVHA3TzYyN25yOTlyMV9qZzhzLTRZNHlDMFF4emdVQU9UbGZnWnktMC1tNTFQUURsN1NxRW05TUhyNW1odXcwbWI0T2xnYXlkdXkyaXNpS0VXMGlVZDVHcGNpamkw?oc=5",
-        "kind": "nyhet"
-      },
-      {
         "date": "2026-12-11",
         "title": "US consumer prices fall as markets put January Fed rate rise odds at 76%",
         "source": "Antigua News",
@@ -1954,6 +1947,13 @@
         "title": "November CPI Inflation: Underlying Softening Visible, Rate Hike Probability Reduces",
         "source": "Seeking Alpha",
         "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNZkxnRmlyN193X1VOYUVEaHdFb3pQVmp0LXlDOGdKeGxnQ1BfTTZyNHlIV19URWt5djFCc2NaMFZkY3o4UHpCWFh0WFZSVGs4cTNSR2hTWUhfRERvLVgwaDRVWXhUcTlKYkhpSk1kNDRuRUMtT3U4OC1NUmp1UzJSeVVaSXJYUk9vNTZqRWxkOXlFNmVsWEVnZEFHYks2bWotbEFfeWNGbHRFWHBSMzRSTjE5a25wWnBrTWRlal90OA?oc=5",
+        "kind": "nyhet"
+      },
+      {
+        "date": "2026-12-11",
+        "title": "Fed's preferred gauge of inflation climbs ahead of possible rate hike",
+        "source": "ABC News - Breaking News, Latest News and Videos",
+        "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQbFd6dlZlV25JVlBjcjRXWWdYUTdqd2ZBeG1WbGI3Z1dGRjhwN0pCWEJteUN2YVBvSHFXbHl2M3VPcS05WU9TTWlQaVpZS3BVTTV1Sk1kVTNDSXQyOWlMLUJOT1ViUnhGUnM0Qkhxc3BGUlFMeUU2aHVBYy1SQTJPNVZDZUJwWkdhLUVUdWZNREdxaHI2R1BROTZlbTliVHZCVFdUWGMzaU02UdIBrwFBVV95cUxPWE1jU1l6LVdTcGhmTWp6aUROSnFNX0tsQVF2Q0FRam85VGs4SS1CNlg3VUpSRF95Y0Z1cnRzdGtGOWM0YWJLUTNhRElWVTNaQzdjVHA3TzYyN25yOTlyMV9qZzhzLTRZNHlDMFF4emdVQU9UbGZnWnktMC1tNTFQUURsN1NxRW05TUhyNW1odXcwbWI0T2xnYXlkdXkyaXNpS0VXMGlVZDVHcGNpamkw?oc=5",
         "kind": "nyhet"
       },
       {
@@ -2212,9 +2212,23 @@
       },
       {
         "date": "2026-12-12",
+        "title": "The AI boom's debt bonanza is drying up amid Fed rate hikes, raising fears of a credit bust and contagion",
+        "source": "Fortune",
+        "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPV2JjSWo0RHRNRW00WGRzdEh0YnBGMUpEMnpQWHM5QURNbkNUMXNYWnR1X1RfVGhMeWxBQVNRUzJ2T0hjNjVsa2hra3N3RC1abC1RWm1nM1p2cVduTmgtSkxoaWU1ekdpSGVQb09RUXREeklOYWM4Q1FPV2RlMEpoLUdQLWxTUDZJVFhtX0xna2tGN1g3SHdQNkVLQVhGSEZMcWk2NFpjVXBDYkVIWWpMTzdjN05tMmx1NzhRWE9acGVVamtVLVJXSFBzTy1IZw?oc=5",
+        "kind": "nyhet"
+      },
+      {
+        "date": "2026-12-12",
         "title": "Suppliers May Be Building for More Capex Than “We Can Actually Install,” per a Fund Manager. Bad News for Nvidia",
         "source": "TIKR.com",
         "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQb0FHNC1lY3ZJOGZkVVFPeENfT0syUTdZcW5mVXhZUXIzUUlpSlVVNG5TU1VBVXFXWVpHT2VkR1pPNHNTM3FIT1djSzlaMUhBOGtzd2xtSkV1akR3V3BrUjdxQWdzSWlHZUwxaDJEa3J3TGpRLS15RDF2OWN6cFd3aXZLd25tS2ZBb0ozRjFGMnhsejZKcTVReE9DczhXTkdqYmhzOFJuYUNrcUJ2YUNvM3Q5TWZfMmw4bWpiYVJQZHl3RkhRbkE4ZUViQ29zdUxiTXljUFlaYjBvNVlySEpJdg?oc=5",
+        "kind": "nyhet"
+      },
+      {
+        "date": "2026-12-12",
+        "title": "Hyperscaler Capex Growth Slows to “About 45%” After 110% This Year, per an Investor on Bloomberg. Nvidia Feels the Downshift",
+        "source": "TIKR.com",
+        "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQZ3NoRTVpSTMwZWNfZXhmQk1tdy1YNWVFVm5SRWwyQmdkRWtKTTRqT1V5Mkw4SEo1c2Y0RTVsZDl5ZTZfc3QwakJKUmRiTVNoeHBFS3BHMXdqS2Y1QWpwSnI2bklXZHZhRVhnV1Y0aVJGZUg4YzJpbjVMS0lGMnd1Y0dWaS0xRDNVcDVUV29JQlBFUXRweEJZTG9UaVlPbVVuWjMxNVY1Z3VYbXNqZlZ6Q1lWeU9qRlBNYzk5N2s5aFVnN0hxUks2LVZaT01QRHQwejYtVmhHUTlCejRLYlZUZWpNYkxFNEh6UUgxLUdR?oc=5",
         "kind": "nyhet"
       },
       {
@@ -2264,6 +2278,13 @@
         "title": "Is the AI Bubble About to Burst? 3 Hyperscaler Trends Investors Should Watch in 2027.",
         "source": "Yahoo Finance",
         "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNTEpkV09rVjQzRURBZjkyTFU1SFVVTWVvd3pFZXJxRmhCVWFQLV9wMkNod05HM3VQZUhmMlNjTTVtNERoc2NvODZZNmRiMWZxSUhNcktTUFpkSEZESDcwaHBHRzBJWEtaUlNhOU5abXUwT1B6U0lBM3c4MFRfUjdwZi1ZODJEZ094Y2tEaWhIU1dTNkhYUHNqZQ?oc=5",
+        "kind": "nyhet"
+      },
+      {
+        "date": "2026-12-11",
+        "title": "Is the AI Bubble About to Burst? 3 Hyperscaler Trends Investors Should Watch in 2027.",
+        "source": "The Motley Fool",
+        "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNVU1HR0QyaHhub2h6RlYybHd4bGZsY2owdEFmb0pJRV8yZFFaMlJzMUxWSk1CR3FraERjWjZtRDhtNlFIYm1mZktnVFJORm1ZZERYSmthU2RfZTQwbjJNaU44MjRDU01UMG56dDFXa3czZHBVQ0RGd0lOcWtCajNKZDRVTmhYak0zeFlsaTJXTTRSVzY4Q0l6Q0NibW5xdVJDU1ZMU25LVXRmMk85ZVE5T0xodGRiOHE2c0U1WFhTaDZzSmw0?oc=5",
         "kind": "nyhet"
       },
       {
@@ -2408,6 +2429,13 @@
       },
       {
         "date": "2026-12-09",
+        "title": "Strong Demand Keeps Hyperscalers in Buildout Mode | Morningstar Europe",
+        "source": "Morningstar",
+        "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOdl9QY2Z4bk16aXFjaERabVh6bUNmSVZtMHJIRDd5OVUtbThCUTd5NzEzeFMtVGNmdDZCbHZPcFk1a2s2QWVHcFRXNjEwUTZTVndfY2w3ODBTcmJ1TzhDMjYxWVB3X2NKS0hVTE1mLXQxcTFqc0dUUi1mLUhoV2QtVEx6VUZkdXFKY2J4dFhOX3VSYVc4MGdteWdSOFZiVGxtUEVvTzBLSWctdzhY?oc=5",
+        "kind": "nyhet"
+      },
+      {
+        "date": "2026-12-09",
         "title": "Oracle’s $664 Billion Backlog Isn’t IOUs—$75 Billion Is Already Prepaid or Customer-Supplied",
         "source": "24/7 Wall St.",
         "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNWm5UdWt4ZGNjSzNRQlY0cG1OTU9YdlY3d3IwbFNUSS1ObTJ4bFhLTnd0SDNvdUg1YzRYWnB5NEpSb1lZajBxYmkycjdjNXVpdDczQjI2SkFTbFFQTXREcHFPek96RmdHbXZKZkd3aU1rbGN3SlROWElUamcxYWxwYlJPOUJoZFRYLVFNWjdrUDE3Z1MtUzhmaEFLbDJsSFlMeTlKRENzQno0cE5BY004cGxXLVB2amEwZGJZVWc2ZnpNRmo5QXFXeVc4M1E?oc=5",
@@ -2453,34 +2481,6 @@
         "title": "AI Debt Risks Mount: Why Borrowing by Meta, Alphabet, Microsoft and Oracle Worries Investors",
         "source": "TradingKey",
         "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNaEpPZzJXdWZGekJuTVJaclVjbm9oaUJZZ1U2aVJzenZyVU4yM081TzdQZUoxTXhydldqV0l4ZzItZzBCR3lkZm1hcFEtTFo1bmVvbnphdnAybUpKTDFRYlpuZUpNNjNjb0UzaUUwMmJtTjQ4X1lpeGotbzZtdjRkYzNvZGluN2ZSWWU4dXBySnZ0Umt2d0FDY0JKdUZLVjdZdXE4VHdDSWIwNmF5ZnFVUnV6YUZtXzA1dmxLMzVTTlYteTZQalhpZUdiN1BCX2prVTQ3SEthZW05RUpSajBYOFMyUQ?oc=5",
-        "kind": "nyhet"
-      },
-      {
-        "date": "2026-12-09",
-        "title": "AI Debt Risks Are Rising: What Investors Should Watch",
-        "source": "Forbes",
-        "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNcl9YcWQtQ196aEpvRFFWOUd0RUYwWkJrVUtzMVhkYkJPLTdubi1tQ1E3cTVQN3UwdzZCcE00Z1Y4ZFRXMUxabUZybFNUYVZIeVZTMzdILUh3ZDFRc3lLb1dmN3VJcDdBQ2ZxVFlXdldxZm9fX1pLb3hHQzVQZGdXU3ZPc1FwOEt1ck5lNDdYMFpXaEpEczV2ZldtTXlZNVVIYWpIaUhWMERGYy1iTlZZWEo4NlNkMDNxOGlXYUZYckRJaGM?oc=5",
-        "kind": "nyhet"
-      },
-      {
-        "date": "2026-12-09",
-        "title": "AI Boom Shifts Into Deep Debt Waters: Free Cash Flow at All Four Major Cloud Providers Under Strain, Bank of America Warns Capex Is Peaking",
-        "source": "BigGo Finance",
-        "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9ENnZrS0otZVlGRzhwd2d1bmo1UC1QNmhmcTZ0NTVaN1NYTzcxSDF3bC1BWHZrRndHTXlJdkRzTUwydUp6WXpVa281b0cyLXNHTDZMZEdzRnJHbE9hM1c5amJ3MzRqQXVNeXcwdVM5d3BWaG1qaWc?oc=5",
-        "kind": "nyhet"
-      },
-      {
-        "date": "2026-12-08",
-        "title": "❓ ❓ ❓ What Happened During Regular Hours for the First 23/5 Trading Day for the US Market?",
-        "source": "Longbridge",
-        "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9GSHNpOHpGeW5vbHM2c0hub2tvWlkzdkZWdEJFS3RnME5IWTBXdXZ3WmE4WlBfbXcycjl3b05HTm1mdjBFQ2xIaXpiUUdESS04ZUNTdENoMzE?oc=5",
-        "kind": "nyhet"
-      },
-      {
-        "date": "2026-12-08",
-        "title": "Stifel projects hyperscaler capex will hit $1.1 trillion in 2027",
-        "source": "Crypto Briefing",
-        "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1uMG5ucER0a1U1UW1mNlJFTDBoM0hwUFF2QlJzV001MVlRNVlpSEU3aWc3b1cwbFZUX29ZdS1SS2RsemhIa3RrN2l0MUVnQVRuemJZNTJzZ09tSjFOa2JlbzljNFBkeGc3cUNtakJfdGVLWHNSaDg0akx3?oc=5",
         "kind": "nyhet"
       }
     ]
