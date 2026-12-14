@@ -2308,7 +2308,111 @@
       "audio": "https://traffic.megaphone.fm/TIFM7136313716.mp3?updated=1706729904",
       "minutes": 56,
       "collection_id": 1128955736
+    },
+    "525c1dc84af4": {
+      "id": "525c1dc84af4",
+      "date": "2026-12-12",
+      "show": "tastylive (YouTube)",
+      "title": "Overtime og tasty GUESTS med Cem Karsan, 10. og 12. desember 2026",
+      "link": "https://www.youtube.com/watch?v=uav35Pv86xo",
+      "audio": null,
+      "minutes": 23,
+      "collection_id": null,
+      "transcript_status": "ok",
+      "message": null,
+      "analysis": {
+        "karsan_deltar": true,
+        "oppsummering": "To klipp fra tastylive: Overtime tatt opp på Fed-dagen 9. desember og publisert 10. desember (14 min, https://www.youtube.com/watch?v=e5FF_CbG_7A), og et intervju publisert 12. desember (8 min). Karsan kaller hevingen en reell politisk feil, men også delvis tilsiktet: en sterkere dollar trekker penger hjem til lange statsobligasjoner og ut av risiko, også hyperskalergjeld og fransk og japansk gjeld. Han mener fallet på 25 til 40 % er rundt 10 % på vei og ser ingen bunn før midten av mars. Forløpet blir trappetrinn ned med lav volatilitet, mellom 2022 og Liberation Day, med en bratt siste uke. Fed snur trolig i første kvartal, og det blir kjøpssignalet. Oppgangen etter Fed-møtet er motrally drevet av opsjonsflyter, som topper mandag til onsdag 14. til 16. desember.",
+        "pastander": [
+          {
+            "tema": "Fed som policyfeil",
+            "pastand": "Hevingen og flere hevinger i prognosene er en reell politisk feil, men delvis med vilje: en sterkere dollar skaper etterspørsel etter lange statsobligasjoner og trekker penger ut av risikoaktiva.",
+            "tall": "",
+            "tidshorisont": "desember 2026",
+            "sitat": "I really do believe this is a meaningful policy mistake",
+            "tid_sek": 15,
+            "forhold": "bekrefter",
+            "gjelder_krav": "fed_des"
+          },
+          {
+            "tema": "Fed snur i første kvartal",
+            "pastand": "Fed vil snu, trolig i første kvartal 2027. Snuoperasjonen blir kjøpssignalet. Inntil da er nedgangen bare så vidt begynt.",
+            "tall": "",
+            "tidshorisont": "første kvartal 2027",
+            "sitat": "until the Fed pivots, which it eventually will here",
+            "tid_sek": 110,
+            "forhold": "bekrefter",
+            "gjelder_krav": "qe"
+          },
+          {
+            "tema": "Fallet er 10 % på vei",
+            "pastand": "Av fallet på 25 til 40 % han har varslet, mener han markedet er rundt 10 % på vei. Ingen rask V-bunn: bunnen kommer tidligst i midten av mars. Den siste delen, kanskje 10 %, kan komme på én uke.",
+            "tall": "25 til 40 %, 10 % så langt",
+            "tidshorisont": "til midten av mars 2027",
+            "sitat": "mid-March would be my estimate",
+            "tid_sek": 376,
+            "forhold": "endrer",
+            "gjelder_krav": "spx"
+          },
+          {
+            "tema": "Forløpet",
+            "pastand": "Fallet blir trappetrinn ned med lav volatilitet, som 2022, men styrt som Liberation Day, omtrent halvannen gang så stort. Man kan falle 30 % uten et krakk.",
+            "tall": "ca. 1,5 x Liberation Day",
+            "tidshorisont": "første kvartal 2027",
+            "sitat": "You can be down 30% without a crash.",
+            "tid_sek": 475,
+            "forhold": "nytt",
+            "gjelder_krav": "spx"
+          },
+          {
+            "tema": "Motrally fra flyter",
+            "pastand": "Oppgangen etter Fed-møtet er flyter, ikke makro: rekordstort desemberforfall, lavere skew og meglere som må kjøpe tilbake aksjer. Flytene topper mandag til onsdag 14. til 16. desember, trolig onsdag morgen. Deretter tynn handel i julen.",
+            "tall": "",
+            "tidshorisont": "14. til 16. desember 2026",
+            "sitat": "structural positive flows uh peaking at the Monday into Wednesday of next week",
+            "tid_sek": 301,
+            "forhold": "bekrefter",
+            "gjelder_krav": "spx"
+          },
+          {
+            "tema": "Oljen og etterspørsel",
+            "pastand": "Oljeprisen faller fordi etterspørselen faller, særlig fra datasentre og Kina, der etterspørselen er den laveste i år. Inflasjonen henger etter oljeprisen, og diesel er det egentlige problemet.",
+            "tall": "",
+            "tidshorisont": "nå",
+            "sitat": "oil is telling you that that demand is falling off",
+            "tid_sek": 154,
+            "forhold": "nytt",
+            "gjelder_krav": ""
+          },
+          {
+            "tema": "Markedet tolket ikke Fed som hauk",
+            "pastand": "Medverten påpekte at lange renter falt og gull og sølv steg etter møtet, mens dollaren ikke klarte å stige. Karsan forklarer oppgangen med flyter, ikke med Fed.",
+            "tall": "",
+            "tidshorisont": "9. desember 2026",
+            "sitat": "today's action is macro versus flows classic",
+            "tid_sek": 64,
+            "forhold": "nytt",
+            "gjelder_krav": ""
+          }
+        ],
+        "forslag": [
+          {
+            "hva": "Legg til et kontrollpunkt for S&P: Karsan venter ingen bunn før midten av mars 2027, og mener fallet var rundt 10 % på vei 12. desember",
+            "begrunnelse": "Konkret og etterprøvbart, og det strammer inn vinduet november til juni"
+          },
+          {
+            "hva": "Legg til et kontrollpunkt for QE-signalet: Karsan venter at Fed snur i første kvartal 2027",
+            "begrunnelse": "Han gir et tidsvindu for snuoperasjonen som er kortere enn seks til ni måneder"
+          }
+        ]
+      },
+      "analyzed_at": "2026-12-14T12:08:57Z",
+      "model": "Claude i Claude Code (manuell analyse)",
+      "transcript_source": "YouTube, automatisk teksting lest i nettleser (to klipp fra tastylive)",
+      "transcript_url": "https://www.youtube.com/watch?v=uav35Pv86xo",
+      "display_title": "Overtime og tastylive med Cem Karsan, 10. og 12. desember 2026 (to klipp)",
+      "display_link": "https://www.youtube.com/watch?v=uav35Pv86xo"
     }
   },
-  "generated": "2026-12-13T21:57:02Z"
+  "generated": "2026-12-14T12:07:09Z"
 }

@@ -2,6 +2,11 @@
 
 Nyeste øverst. Hver endring: dato, hva, hvorfor.
 
+## 2026-12-14
+
+* Nye Karsan-klipp analysert via YouTube: Overtime 10. des. og tastylive 12. des., samlet og lagt inn manuelt (7 påstander, 2 forslag). Hovedpunkter: hevingen er en reell politisk feil, men delvis tilsiktet for å styrke dollaren; fallet på 25 til 40 % er rundt 10 % på vei; ingen bunn før midten av mars 2027; Fed snur trolig i første kvartal, og det blir kjøpssignalet. Ingen forslag lagt inn før Frode godkjenner. Ikke analysert: The Consequence Report 11. des. (gjenbruk av Natalie Brunell-intervjuet 4. des.) og ITC-konferansen (tatt opp 20. til 22. nov., publisert 10. des.).
+* Signalet Ingen Fed-heving i desember er brutt: øvre Fed-mål er 4,25 % fra 10. desember (FRED DFEDTARU).
+
 ## 2026-12-10
 
 * Nye Karsan-uttalelser analysert via YouTube: tasty GUESTS 4. des. (4 påstander, 1 forslag) og tre tastylive-klipp 8. til 10. des. samlet (lagt inn manuelt, 8 påstander, 3 forslag). CNBC-intervjuet 9. des. ("policy mistake") er tatt med som påstand med kilde i CNBC og Karsans post på X, uten transkripsjon fordi CNBC stenger for nettleseren. Hovedpunkter: før Fed-møtet ventet han en heving med mild melding eller ingen heving; Fed hevet og signaliserte flere hevinger i 2027; etterpå kaller han hevingen en politisk feil og et spill for troverdighet før stor QE om seks til ni måneder. Flytene topper til VIX-forfallet 16. desember. Ingen forslag lagt inn før Frode godkjenner. Fortsatt uten transkripsjon: tasty GUESTS 30. okt., 13. og 27. nov., tasty Crumbs 21. sep., David Lin 24. nov., Natalie Brunell 4. des.
