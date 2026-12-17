@@ -1,5 +1,17 @@
 {
   "episodes": {
+    "856fc6c38b3f": {
+      "id": "856fc6c38b3f",
+      "date": "2026-12-16",
+      "show": "Schwab Network",
+      "title": "Cem Karsan & Noel Smith on Liquidity's Role in Volatility, \"Beginning\" of Larger Event",
+      "link": "https://podcasts.apple.com/us/podcast/cem-karsan-noel-smith-on-liquiditys-role-in-volatility/id1529002119?i=1000807885253&uo=4",
+      "audio": "https://anchor.fm/s/f589d064/podcast/play/131542671/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-16%2F439606544-44100-2-fb51ba114dcd38.mp3",
+      "minutes": 9,
+      "collection_id": 1529002119,
+      "transcript_status": "mangler",
+      "message": "Ingen transkripsjon i feeden. Lydtranskribering er av (TRANSCRIBE_AUDIO)."
+    },
     "525c1dc84af4": {
       "id": "525c1dc84af4",
       "date": "2026-12-12",
@@ -2414,5 +2426,5 @@
       "collection_id": 1128955736
     }
   },
-  "generated": "2026-12-16T17:27:02Z"
+  "generated": "2026-12-17T00:21:54Z"
 }
