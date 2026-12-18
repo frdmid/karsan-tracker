@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-18T13:01:55Z",
+  "generated": "2026-12-18T19:53:49Z",
   "sources": {
     "karsan_Google News": "https://news.google.com/rss/search?q=%22Cem+Karsan%22+when%3A14d&hl=en-US&gl=US&ceid=US%3Aen",
     "karsan_Apple Podcasts": "https://itunes.apple.com/search?term=Cem+Karsan&entity=podcastEpisode&limit=50",
@@ -9,11 +9,10 @@
     "qe": "https://news.google.com/rss/search?q=Fed+%22quantitative+easing%22+OR+%22balance+sheet%22+OR+%22Treasury+purchases%22+when%3A14d&hl=en-US&gl=US&ceid=US%3Aen",
     "uavhengighet": "https://news.google.com/rss/search?q=Warsh+Bessent+Fed+independence+when%3A14d&hl=en-US&gl=US&ceid=US%3Aen",
     "formuesfond": "https://news.google.com/rss/search?q=%22sovereign+wealth+fund%22+OR+%22Treasury+buyback%22+Bessent+when%3A14d&hl=en-US&gl=US&ceid=US%3Aen",
+    "inflasjon": "https://news.google.com/rss/search?q=US+inflation+CPI+%22rate+hike%22+OR+%22inflation+expectations%22+when%3A14d&hl=en-US&gl=US&ceid=US%3Aen",
     "ai_kreditt": "https://news.google.com/rss/search?q=hyperscaler+capex+OR+%22AI+debt%22+OR+%22credit+default+swap%22+Oracle+OR+Meta+OR+Microsoft+when%3A14d&hl=en-US&gl=US&ceid=US%3Aen"
   },
-  "errors": [
-    "Inflasjon: Henting feilet: HTTP Error 429: Too Many Requests"
-  ],
+  "errors": [],
   "karsan": [
     {
       "date": "2026-12-16",
@@ -675,9 +674,23 @@
       },
       {
         "date": "2026-12-18",
+        "title": "US 10-year Treasury yield holds at 4.84% as stock sell-off drives bond demand",
+        "source": "JournalArta",
+        "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOTjJUM2dsS0NaUlhNR3VkTXJhelZlNXlDSkRvY3gyMU9EZ3hzc0xtbk9lZ3hKYTRiMnNWUG5ES1hGTXVJMWpETUVjSE9BdU1MZElYblVGZU5pMFVNS3pfU1hqNGhIc1BTR19aYkh6QzVtMjBXb1hmWTBYRDg2MWI0Sm45dFNETGpaUVpXOVktRTFTYk9ZYVpoUVY1TkJ6UUxkdWtSQmlRZi04dVdqZG1yTERBNTVFZw?oc=5",
+        "kind": "nyhet"
+      },
+      {
+        "date": "2026-12-18",
         "title": "Treasury Rates Today: December 17, 2026",
         "source": "Forbes",
         "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9yck9yOUFWR0FpdE9oMU00NGZWMVVrb25MOWxBWmRuU3Ztc1FvdGJZZlBMXzZwUnpPQVp5Mlg4UzFwX2VZTG00SUFUa3p0VVoxRFZOY2M3V2N3R1ZlLXhCdVVpWHNKd2s?oc=5",
+        "kind": "nyhet"
+      },
+      {
+        "date": "2026-12-18",
+        "title": "Popular Treasuries Trade Targets 10-Year Yields Falling Below 4%",
+        "source": "Livemint",
+        "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQVlFvR1dIaVo5cF9iYXJkc21sQnQ3bFVGN0VpcVZPa1ZwVjVzQlZvb2tTdmpaZTVudmdrY1BBaktabk0zRjBZQ3MwWUhhQUFnVE50cnNmcTJ2VTIyeHRvQ1BuQWxrUVljWDB5NVhNTWY2S0VXQ3NLMTVVYkJFWmdCaHE3d3pKeno5WnhEcmRkSG1SYUtqbG11OWNBVG5XZmRJTjgxb0JQUm5HeEhGWTJmSS1STmxad9IBuwFBVV95cUxNeGdoU3pzbERack14c2ZFRHVsalF6RDFvZ2hEV2I4VnEyZ3FxSF9nVW5YTmd5Y1FCOEN1dXJfN185bk5Lb3ltd0E4enUyQ3R1VFdDU3NMZ0JGUzNBZnFmNjBWVE5wT2JuVEVlNDFtLUxOV2tmZjh6ZFExOGtJbldZV1VGVTItTTlQV3lNY1NnRFZaaHBCRzZfZTRTbTIxeU9SVGRQMjQ4THhrcXB6VzY5TXN1SlQxbTVUOFFR?oc=5",
         "kind": "nyhet"
       },
       {
@@ -927,23 +940,9 @@
       },
       {
         "date": "2026-12-14",
-        "title": "AG Brown Pushes RATE Act to Cap Private Utility ROE to 10-Year Treasury Yield plus 2% to Lower Power Bills",
-        "source": "Lynnwood Times",
-        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFByUEk0RW0wXzF0VUNKeUs3b3ctZjJ6OVQ4WTRQTTlHUzJKNEdCT3FweHQwXy10dEloNnJwU0VGU1d4M013YVdnYnhLSmFxMkxPTThJdGtBckloZw?oc=5",
-        "kind": "nyhet"
-      },
-      {
-        "date": "2026-12-13",
-        "title": "Mortgage Rates Drop to Lowest Since November, Even After the Fed Rate Hike",
-        "source": "Norada Real Estate Investments",
-        "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPRkQ3UC1Eb3RRcy1qRTJ6UjNpWE0tenlOX1JzWWRqbTJYdDFSNm52UGFjVm9iOGRwSENSUHJCZ1EwZzFTSXdlbmgzUE5tbjRPRS02ck03NWJ3aXNkT1pUaW1RREJOb0NZemN3R3poME9DTlMxcHBZRzFCRVZwc29ENjdXVHVIR1YxVk5NZERJbVE5VnBkdnhNUFdCbG40MzZfZHprcy1DWUw?oc=5",
-        "kind": "nyhet"
-      },
-      {
-        "date": "2026-12-12",
-        "title": "U.S. 10-Year Treasury Yield Falls Below Sept. 15 Level at 4.90%",
-        "source": "www.tokenpost.com",
-        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE13VWx0WjV1VEhPbUlQRUVIeTZ5RUZ2OUVOTVZoUHRja0E3SlFwWXhjV2wxMUx0UXdmalEyc3RGeU8zdFFjaXNRLWpjR3pkNEpLTmtXdHpQT0tCUQ?oc=5",
+        "title": "Bitcoin Falls Below 20-Quarter Moving Average; Strategist Warns U.S. Treasury Yield Nearing 5% Could Deal Heavy Blow to Risk Assets",
+        "source": "BigGo Finance",
+        "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB0RmNMZEQ2M3Q1UV9ESnFSVzRXZ2VoZS1UUHItYU1wTWVlSlUyOFhZN0xWaXpzckZaazBYU3J0V19TdU9aZkJfM28wc0VJblVuclJ3WTJkbWkzNkRSTUdseGY5RVRDZmNOR2xESDViYkJfQ25QTGc?oc=5",
         "kind": "nyhet"
       }
     ],
@@ -981,6 +980,13 @@
         "title": "If I Could Tell Every Investor 1 Thing About Stock Market Corrections, It's This",
         "source": "The Globe and Mail",
         "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQQnd4bGFDUEJwdHNDYmlRbnRiTkV5bGVhek5IVVdwYTVlb3RUWTVSX0RCZHlwRVh2ZWJnMVBHWGNMcjhic1pIekdfcURFMklEM1R0czc2bl8tVHhFcndWQ08yejAya2t6SHZfUHFKSGREMHg1cFlHQ3RGSks5MkkwREd2eHRuZWR4d1NKQlJOR2ZOUXh3R3BLX1E1M1hzOU9aQ2lCQXJmYWdMSE5tcGlUWGFLaE95Wm9Ia3JCQ0hybjhqLTlRMzhVY19iSThlbXcxWVZ3akp3RG5tR2lheDNwZVRGNkx6MXVoaU9QNF9TVQ?oc=5",
+        "kind": "nyhet"
+      },
+      {
+        "date": "2026-12-18",
+        "title": "Chip Rally Lifts S&P 500 Out Of A Correction; Nvidia's New Revenue-Sharing Terms For Cloud Providers",
+        "source": "Benzinga",
+        "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNMGFaeG1oNHBkMEo3WE8xV1dQLUFCak1CcGMzR3hXaGJrblNjajdVbmd6NTVnUW00WWpCYlA0ZjdzVXh5WVBpVG9vQ0U5UExGYzlRZHN2ODdjM282RUxXZ0ZrSXd3bG5kSnJHdkhLLXY2c1IxZE40ckhidmFwS1puUF9RYmItcjE5LXpjWUZ5dHJwbVhWV0lOT3k2bEhzUmg4TlBWNHFnWGFrZXFUMi1WUjdlZS1RMVBVa052c215YW96d0NNQXNjVm9mUUgtdEw1MlB1Ujc5SUo5aFh0TlE?oc=5",
         "kind": "nyhet"
       },
       {
@@ -1219,13 +1225,6 @@
         "title": "'I Still See Problems With the Index Itself,' Bank of America's Savita Subramanian Just Warned. Here's What Wall Street's Lowest Target Means for a 66-Year-Old's $900,000 Index Fund",
         "source": "24/7 Wall St.",
         "link": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxQR2hoQVdaNVVZWnByQ1ZqVnFJajRDalNTclFyS250MlhkcHM5eUR2OTNPMlJCcFRtREJQSU40UjhVdFVUYzJrNHkzckJlUkJrYl90NktRakc3QmhHaXNKV2tadEYtRGc1OTZtQ2FsTHJ6NmQwSUFTNUkwZE9jYk12MjAyUHkzQUpSY2MxN2Y4a0dKLUZlZEhEUnlBS0RaZnRWV3hwZ0ZCOVVMTTg4YTRjRzJIci16eEZ6Z3BDeUMtZEljeFl0MklSWFdlWFpDVTBJRzJSd1NyT084R3p5b0tybEhTN21yMG5YRlh3N3VVQ2xfTUhGeHZ4ekFWUEMtWWN1cmVLVndnSTBBanM5NVpERnRpSFVZTkYwTGhpb085ZmlGWThxTzZuemhkT3YtdXlzWjFBMFdKeW1sYzA?oc=5",
-        "kind": "nyhet"
-      },
-      {
-        "date": "2026-12-16",
-        "title": "'I Still See Problems With the Index Itself,' Bank of America's Savita Subramanian Just Warned. Here's What Wall Street's Lowest Target Means for a 66-Year-Old's $900,000 Index Fund",
-        "source": "24/7 Wall St.",
-        "link": "https://news.google.com/rss/articles/CBMi6gJBVV95cUxPb3U5NG10MkRQdWlZTFJha1docUFRS3hBVENZZ2VQdkxCVzlsR0RBWmJRY1lGSDlKYUg0b0JzQk5fdWlsajhzT09kRFZ4QW1SVUQ1QnZycUtUOXF0VEJaaU8wRGVCd09YUFNQR1BPVzNTSzJlcGczY3lpQUo1MFpxanN0YTdyZERPU1dYNWI2OUNHUV83S2RxMi02TVhSZk02OFItcXRyclZMZUJrVUxoUkpwRHJmUFdEUHM3NnZfMlBJMzN5WE1keGtpbjhYdzBmdXZRbTcxcDRFYm9aM21VWURzTVdFWmktQjhkenVmNjhNY0hsTDZ4T0F6czVCSm94OTBLYy1ZMFpNbUNNdUZVRHI0TmZSUl9NNGs4SmZJNTRqZWF6ODdXeVJ4LTRBeTNfY05zWWF1VEhXdktTMWR4dmw1Uno5SUhnVS1vVWJ0c1hlWlN5QUM4R09jOG41Z1gwSWZRS2o2UjRGQQ?oc=5",
         "kind": "nyhet"
       }
     ],
@@ -1504,10 +1503,10 @@
         "kind": "nyhet"
       },
       {
-        "date": "2026-12-11",
-        "title": "U.S. Bank Reserves Jumped $86.9 Billion in a Week",
-        "source": "GoldSilver",
-        "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOSTk4UEJpNXU1Nk9VQWpzY0hnWVhkYV9uR2xvYXV6Q1J3ZVFMWTZSaGJHZTV2eXBUSUZpR1NZaS1wTU1UTmtZYnVLNGZiTG1GTG5xcHZ3N2taQnV6c1pDakI5aXFfbk56TXhPY1U4WS1vV3pJdVYxcmlLaDdGQTdjT2ZOdXhVckIyV3ZTX3oxMWw2dTRPQm50UkRMb3c?oc=5",
+        "date": "2026-12-12",
+        "title": "Arthur Hayes Deploys $1.01M Into HYPE, UNI, ENA, ZEC After Fed Resumes $10B Bill Buying",
+        "source": "OneBullEx",
+        "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQTkxhdFFhbkxuajFIREJFWllGZ29MWEN3QTBmbUp3OHpBTGJGUHBrc3VfVlloZ0ppdGxJaXo1T3NsWDdwUTJKWmZBeG5oY2hmYS10YnJYc1pOai15N1JXUzd3WU1QN2t3ZXNwT1lxOGw0VXkwaDdCWGdSdE16ZUZxYWY5T0tBVzd5UUFxRzY1VXJ5dEgtcnlIRnU4U3Z5VTNuQWlKYWNPZmluRjJMUXVINVdybkhYU1llUkVyVWs0OFI1UQ?oc=5",
         "kind": "nyhet"
       }
     ],
@@ -1930,6 +1929,20 @@
     ],
     "inflasjon": [
       {
+        "date": "2026-12-18",
+        "title": "Lost retirement savings, IRS help: What the new bipartisan bill means for Americans",
+        "source": "The Financial Express",
+        "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQLUNtcHVvTFRhTWpMYXBiRnNnbEVQLVk2bWU1aDVUVzU3YzVjUzhFOTdua2lXdlRrZklDVFI4Nkl1bERiWVE2a2Jsa2ptYmYxbkR4TFRDam9DZ1BtekZ6U2FjRDZxNTM3Y2FLZUh5Vy13c1M4cWUwZVdaTzJXajgxRDJRRlBCYkw5Q1BjQmdEZ1hOMDFMOVF0TW1oalpxTGdxVjl3OWFOV0pMd1I0UlI5SUdwcUYwZ0kwV0RwZ1JKM2RVRFNVWkdmQXdGVElvV2RnekVLOE5OTnh0UdIB4AFBVV95cUxQRlVjcUdsZ1dpOHBfTmxWZS1iQ2x0ZTc5UEE5ODkxWkdrV0JJMkVlN2lzZzFHMDZzbWUxc09CWURrdlhNQktPTTQ3cTR0SFBEbkdURTVmMW85S1FzODZnLTFmUkhkQ1ljZmtialNyamljN1VpQmhHV09rZzRfTXJEcFphUjdIbC1mWDdhWFlqMmx2eWFXMThOY1AtTEEtWW9UNm95elFTRFJIZmFva0lmYjFmSkx3M0dnRVduRWg5R3Q0aERGSHVTVEh0T3FrTFh3VmZnXzNnNzRjNDNXX0p3OQ?oc=5",
+        "kind": "nyhet"
+      },
+      {
+        "date": "2026-12-17",
+        "title": "Fed's preferred gauge of inflation climbs ahead of possible rate hike",
+        "source": "ABC News - Breaking News, Latest News and Videos",
+        "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQbFd6dlZlV25JVlBjcjRXWWdYUTdqd2ZBeG1WbGI3Z1dGRjhwN0pCWEJteUN2YVBvSHFXbHl2M3VPcS05WU9TTWlQaVpZS3BVTTV1Sk1kVTNDSXQyOWlMLUJOT1ViUnhGUnM0Qkhxc3BGUlFMeUU2aHVBYy1SQTJPNVZDZUJwWkdhLUVUdWZNREdxaHI2R1BROTZlbTliVHZCVFdUWGMzaU02UdIBrwFBVV95cUxPWE1jU1l6LVdTcGhmTWp6aUROSnFNX0tsQVF2Q0FRam85VGs4SS1CNlg3VUpSRF95Y0Z1cnRzdGtGOWM0YWJLUTNhRElWVTNaQzdjVHA3TzYyN25yOTlyMV9qZzhzLTRZNHlDMFF4emdVQU9UbGZnWnktMC1tNTFQUURsN1NxRW05TUhyNW1odXcwbWI0T2xnYXlkdXkyaXNpS0VXMGlVZDVHcGNpamkw?oc=5",
+        "kind": "nyhet"
+      },
+      {
         "date": "2026-12-17",
         "title": "Canadian Dollar Loses Support as Soft CPI Trims Rate Hike Bets",
         "source": "www.stonex.com",
@@ -2018,13 +2031,6 @@
         "title": "November CPI Inflation: Underlying Softening Visible, Rate Hike Probability Reduces",
         "source": "Seeking Alpha",
         "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNZkxnRmlyN193X1VOYUVEaHdFb3pQVmp0LXlDOGdKeGxnQ1BfTTZyNHlIV19URWt5djFCc2NaMFZkY3o4UHpCWFh0WFZSVGs4cTNSR2hTWUhfRERvLVgwaDRVWXhUcTlKYkhpSk1kNDRuRUMtT3U4OC1NUmp1UzJSeVVaSXJYUk9vNTZqRWxkOXlFNmVsWEVnZEFHYks2bWotbEFfeWNGbHRFWHBSMzRSTjE5a25wWnBrTWRlal90OA?oc=5",
-        "kind": "nyhet"
-      },
-      {
-        "date": "2026-12-11",
-        "title": "Fed's preferred gauge of inflation climbs ahead of possible rate hike",
-        "source": "ABC News - Breaking News, Latest News and Videos",
-        "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQbFd6dlZlV25JVlBjcjRXWWdYUTdqd2ZBeG1WbGI3Z1dGRjhwN0pCWEJteUN2YVBvSHFXbHl2M3VPcS05WU9TTWlQaVpZS3BVTTV1Sk1kVTNDSXQyOWlMLUJOT1ViUnhGUnM0Qkhxc3BGUlFMeUU2aHVBYy1SQTJPNVZDZUJwWkdhLUVUdWZNREdxaHI2R1BROTZlbTliVHZCVFdUWGMzaU02UdIBrwFBVV95cUxPWE1jU1l6LVdTcGhmTWp6aUROSnFNX0tsQVF2Q0FRam85VGs4SS1CNlg3VUpSRF95Y0Z1cnRzdGtGOWM0YWJLUTNhRElWVTNaQzdjVHA3TzYyN25yOTlyMV9qZzhzLTRZNHlDMFF4emdVQU9UbGZnWnktMC1tNTFQUURsN1NxRW05TUhyNW1odXcwbWI0T2xnYXlkdXkyaXNpS0VXMGlVZDVHcGNpamkw?oc=5",
         "kind": "nyhet"
       },
       {
@@ -2200,13 +2206,6 @@
         "title": "U.S. Inflation Rises 3.7% Despite Falling Gas Prices, Rate Hike Pressure Builds",
         "source": "파이낸셜뉴스",
         "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5rbF9OMThIY2R2MEl5dUc3R2hJS0hvZjFTMnVBTzQtR3ZGTDI1dUdEUWZBWmVrSXVGeE1nN19SWEJrbjVGOVJYZUdqd0lNSlBWU0llaTd4bTQ?oc=5",
-        "kind": "nyhet"
-      },
-      {
-        "date": "2026-12-10",
-        "title": "U.S. Consumer Price Index (November 2026)",
-        "source": "TD Economics",
-        "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFAxQXZRRHAwMnVaRHpaUG00QmNSV0lsOW1CN2JxU20zSGhMcFI4QVRfU1RBdWlWanRmX1k0M0ZxQzd6djFZM0E?oc=5",
         "kind": "nyhet"
       }
     ],
