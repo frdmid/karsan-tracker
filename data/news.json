@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-19T00:42:28Z",
+  "generated": "2026-12-19T09:27:01Z",
   "sources": {
     "karsan_Google News": "https://news.google.com/rss/search?q=%22Cem+Karsan%22+when%3A14d&hl=en-US&gl=US&ceid=US%3Aen",
     "karsan_Apple Podcasts": "https://itunes.apple.com/search?term=Cem+Karsan&entity=podcastEpisode&limit=50",
@@ -963,6 +963,13 @@
       },
       {
         "date": "2026-12-18",
+        "title": "News by CNBC TV18 on TradingView, 2026-12-18 — cnbctv:5b9bed728094b:0",
+        "source": "TradingView",
+        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1wbnhidW9YSUowc3c0eXBnSndLemNFMWVPLWozQXh5TjQxNHFMWnNrZmVhT094OHNzTTZ6SW5KaFJSYXFzYUQyMzVkSG5ZWG5qQzNGZTF0WXl4V3NVd1pvZjNhQzVOeG8?oc=5",
+        "kind": "nyhet"
+      },
+      {
+        "date": "2026-12-18",
         "title": "Market Volatility Is Accelerating as the Year Nears a Close. 3 Consumer Stocks That Have What It Takes to Weather the Storm.",
         "source": "The Globe and Mail",
         "link": "https://news.google.com/rss/articles/CBMiswJBVV95cUxOVHVONDU0cDcxdE5nNjFhNTlnWUEyYnlMMkdxeUxpd2htOHlmQnRvMVdBVDNZR2lRQkM2a180Y1o4RHVjS0FjU0N3Q25nOUl3TEw0bzlVWm9qMEVMWUFKZTVZQ0xLQ25HSGlldkNTSWh4SUJFSWI0NF9GUjhFNDNhaG5DdXNoNGV2RENlLTBVN29RR0trNVpJQnFzS1ZEWkMwbTlQRXZ2TzFOcDQtdEQydXBTV19QS0ZJVDFPbVdqQlRRVWZCeFdsRDg0bmV6WWl3ZklrcmM4RzRzZ3htajZXZ08xY0RVRTJQbDQtaXdaM3dnU0pud29jMmlHMnhuNWZHT3oyQk5YbVNkY29PVk5tcE5tb19tNVFMblFEVjdyQ1hjaVpBaUx6MEZTcGQ4a0tqV2dZ?oc=5",
@@ -1218,13 +1225,6 @@
         "title": "Global Stock Selloff Intensifies as S&P 500 Annual Gains Narrow to 0.7%",
         "source": "Investors King",
         "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZWVycnhaXzJNUnVZUXY5ZFpVLTFaaEZPZi13clZ1ZjBGdTdZRWNleDNOdzhMRVl6ZVNLaDFnNnBjYl8yVTNZcDhzbG9uUzA4dkFxa3p0TFE3QmUydGkyRzNKWUdnZDRnbjJ1Z0hMbWlteE93b2dHMk1sd3RkZ05WRG9tY1EyTThicHF1VXJKVXRjWXFxR2dIZXZtSVRqY1lTWGVXOGxHWDJ5Wm_SAbABQVVfeXFMTlA4TzloT19uSmI2S2oyY0h1amxVVGxKOGRnWGN4SWlPTHVMNzNtZEtPWXpVR1VNY0xDRWszVXBoYzdha1dfcmY1d3Q3Wkx4bVI0QU1YUDlMcHd5QnNneHVxX0tiRTRuZ0R4aEIzcDJTTVZEVFE0czU5WmZIcEhwbmhGZ1ZUdDZZMjNqT0xWMXF1cTFsY2wwempyNjRWcmdrY25rVFZpbWJteDRFMzJja2o?oc=5",
-        "kind": "nyhet"
-      },
-      {
-        "date": "2026-12-16",
-        "title": "Banks’ record losing streak plunges sector into bear market. Two major worries plague the industry",
-        "source": "CNBC",
-        "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPQWNUbGI0YzB2WVJDdjA0VEYtVm9zU3BlRnRXUUlUMzVfOU5hWjRjc3B5SG5tV0xmd3F1WnVGUE5ZaGtTX2wzbUtKdExBMGRabkhyMlBral9QQ2hTYWNTRVZMbzVCUUsxN01FdktFWGVrcUFfUzlRMkVLcTBid2dveVVkb3owUnBCU0c4cXNfLWpjdGVGd3BLOFo1dWXSAaIBQVVfeXFMUGlmV1NaMGN4dTljWS13TjVMMWhwNnBVQ1k5bmI4ZXJSWm9nRGxHSFVPRG83YXFySEhIYkJzOWNKcDcwWnZGZ0RPalVMREhhQ3RmY2dGQkV3QkRydWttXzBYMWRuek9pQmFmREtHZzNQYjZMV2NfWlJTd0dzNGM1bGpoM2pscGU2VVVWbjBmS01ZemZNUjhUQWR4d1hHWkdxMUZB?oc=5",
         "kind": "nyhet"
       }
     ],
@@ -2021,13 +2021,6 @@
       },
       {
         "date": "2026-12-11",
-        "title": "Render Slips 5.11% to $1.076 as Fed Rate Hike, Hot CPI Bruise Altcoins",
-        "source": "BigGo Finance",
-        "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9MaTVieVA2TU9yZ3owc3Jmb05lekdXZl9pZE5yejd4aERibzc1a21TYjJWUzJlZ0FOMldaWmlIdjhfWjFGNnFwRDN0MjctR2x6cU84dUcxTGduNE1jQmVMaUsxdjdQd1g3S3dzaTJ0U1lzeS1XZUE?oc=5",
-        "kind": "nyhet"
-      },
-      {
-        "date": "2026-12-11",
         "title": "November CPI Inflation: Underlying Softening Visible, Rate Hike Probability Reduces",
         "source": "Seeking Alpha",
         "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNZkxnRmlyN193X1VOYUVEaHdFb3pQVmp0LXlDOGdKeGxnQ1BfTTZyNHlIV19URWt5djFCc2NaMFZkY3o4UHpCWFh0WFZSVGs4cTNSR2hTWUhfRERvLVgwaDRVWXhUcTlKYkhpSk1kNDRuRUMtT3U4OC1NUmp1UzJSeVVaSXJYUk9vNTZqRWxkOXlFNmVsWEVnZEFHYks2bWotbEFfeWNGbHRFWHBSMzRSTjE5a25wWnBrTWRlal90OA?oc=5",
@@ -2185,6 +2178,13 @@
         "title": "US CPI Falls In November As Gas Prices Tumble — Bullard Says Decision On January Fed Rate Hike A ‘Close Call’",
         "source": "Yahoo Finance",
         "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQSFdaN1RpNFkxNWlvU2htVW9tR0d1QWVtTFpQaWhJdnpWMmRxV25hQURxOXlyQ1lFdi1mN2lIal8wbVA1T2xNVmtQWjFGSlVmcGRrMjg5bDY0UGItOV9KRUNuSkg2VGFUMDNhcGFwN0E2NFFfUkMydWNIcURKNXNOa0dicF9sRjlib1pCdWw3dWxKUmFU?oc=5",
+        "kind": "nyhet"
+      },
+      {
+        "date": "2026-12-10",
+        "title": "US CPI Falls In November As Gas Prices Tumble — Bullard Says Decision On January Fed Rate Hike A ‘Close Call’",
+        "source": "Stocktwits",
+        "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQQmtHQ1JBTFJPVDVtanBEQ0kwWG5JRUp5OEpDejR0X2lwLWRTOTd1WWxQdzVqdVcwVmQ4UjFaZnEyZ0RJOGRWWDAzX1BQUjJuQUxITGYyY1VBZVQ1MkdwVnd0Q0FRYW12eG9FeGVVd3F4enNyTklHX3d3NXlYbXVzYXdsZEs1dW84dGoybjc3bXF2cWZ3VWVlNHRRVjhOMThUWjhacEFYcDNhZWd4dWtlTU5ZcC1sTG13Ty1xbkJIQTRYU0dyNFdpNUN2LURkX1NDc0MzanVZbGFrSDFYd2dzbjEzNmZsVC10cHpFRER0eFZ3aGlqZTQ1aFVISjNDQQ?oc=5",
         "kind": "nyhet"
       },
       {
