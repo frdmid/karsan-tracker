@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-21T21:09:05Z",
+  "generated": "2026-12-22T02:43:21Z",
   "sources": {
     "karsan_Google News": "https://news.google.com/rss/search?q=%22Cem+Karsan%22+when%3A14d&hl=en-US&gl=US&ceid=US%3Aen",
     "karsan_Apple Podcasts": "https://itunes.apple.com/search?term=Cem+Karsan&entity=podcastEpisode&limit=50",
@@ -666,6 +666,20 @@
   "topics": {
     "rente10": [
       {
+        "date": "2026-12-22",
+        "title": "10-Year Treasury Yield Back Above 5% on Fed Hike Bets",
+        "source": "Gotrade",
+        "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPWFZpN3VQbnhDNkkxeVlESXI2YV9Qblc5aU9PN3NlZ1dOM2RGZTBkUUFVVjVHeXJKd1VNUmphLXhXQjhkQjBMcFVuYUM3UWFKQmQtZE1TcWZ6bFE5R3o1ODYwUTlwVTNYbEtqT0dwSmdWaFQ4ZC01VTVFWXhGT09MVTVvWWszYWVBYnhBQXlB?oc=5",
+        "kind": "nyhet"
+      },
+      {
+        "date": "2026-12-21",
+        "title": "[U.S. Stocks] Close Higher on Big Tech Strength; 10-Year Treasury Yield Tops 5%",
+        "source": "아시아경제",
+        "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE0wWlhuNzhrM0Z3aGpPVTQ4bTNOTmFneDB2VWczR2NoR21WY2o4bDF6cnBHc1NuZTZzMkoxVlVtTmtQOTByYVgzNnM5dVB3d3JkSFVDSkt6R1RBU3dBSm1XMHZIS0E?oc=5",
+        "kind": "nyhet"
+      },
+      {
         "date": "2026-12-21",
         "title": "US Treasury Traders Brace for January Inflation and Jobs Data as 10-Year Yield Tests 5% Threshold",
         "source": "BigGo Finance",
@@ -716,6 +730,13 @@
       },
       {
         "date": "2026-12-21",
+        "title": "Gold drops again as U.S. 10-year Treasury yield rises to near two-week high (GLD:NYSEARCA)",
+        "source": "Seeking Alpha",
+        "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQV1lIbmhpdFBwVkFHVk5ZMlFELVBGVnZIU2pkdnN0WUlGYy1NZmJaRWJ1S1JZZ3lJTDdPaTIzMHRLWGVFbnBJUkJVYXNiUS1Fb2tYbklwNEtYWEhKdXpaWmo4SHhxMkx6dW8zU19WVHlIVXM2SDlEQUtBTmo4QkVxU2MtZnVMODMwX2ZOSDN4MFZYNk5iRUZNYW1RXzMzZUp6WF9nNERKR08wa29Pc2FlVQ?oc=5",
+        "kind": "nyhet"
+      },
+      {
+        "date": "2026-12-21",
         "title": "Euro Struggles Against Dollar, Tests Break Below 1.07; U.S. 10-Year Treasury Yield Falls to 5% Range",
         "source": "BigGo Finance",
         "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9NcEZUM2RoaWN2RVEtM0ItbGdzOUt4d042THZmcnRiT2JiV2pFdTRwZlVyNjVhMWZqSDdmSU1YY1YxS0dLYlJjY29Sa3VDanlfS3VoSnN2cFI0d1MycG10Tk5jWkttT2RqZzVBMGNBZHNvekY3SFE?oc=5",
@@ -740,6 +761,13 @@
         "title": "10-year Treasury yield climbs back above 5% ahead of key inflation reading",
         "source": "PrimeXBT",
         "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQNzdKTXJvYTlib0FWRXRTNzljcWhmSHFaRVF1bUZyRzc1VVBObFZONDhsRWtzTjJNSk13WjZpT1B5M19FYUZpdWZjS3VqU3o5RUtQM3IycDRia0hZVXlQSnVocDFwRUd6MEJoR1JPaGNlYVlwM3ZiX0tFb2dCMHlNWUJHVFhzY3pPMjFsTmY1OHJnX1pZUXdfWm9YR1NiX0loYlE?oc=5",
+        "kind": "nyhet"
+      },
+      {
+        "date": "2026-12-21",
+        "title": "10-year Treasury Yield Retakes 5% Ahead of Wednesday's PCE Read",
+        "source": "Briefs Finance",
+        "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPbWJ6T0dlYlQ4NTBidXJReXlWOUs1SlJxM2lha3hxQkk3MUVZWF9DZGIyNURGeXNrZlk4QXlWMWNhcllmcmh0aC1RbTdTdF9TejRLSTNzWjJ2TE5jY3F2STd1clZiMmpfWlNINmdXQTFrLWNsWTRBWU1lSjBmX185UWlFS0tOM0tRWnFhZHBxUGoxdw?oc=5",
         "kind": "nyhet"
       },
       {
@@ -810,13 +838,6 @@
         "title": "Nasdaq futures fall as Micron earnings disappoint investors",
         "source": "TradingView",
         "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxONlZWcm1KcVRpWXAzRkd2elA1YWl1MlVBa3lfTEtfVFoxQjFubFQ1OTRLb3VncEZPTmw3LWI2NkZSUXZXV3JYSk43YWhPRk1UcG42VVN0bXIzZV9ib1h0cW9jeEROdHpkc0dNX1NyanhEeDh4MTVMUWo4d1Y1UzkxbFpQdE5BVm1SSmFSbWktZ2hZUzY2RERuTlpNSTZwTjBldExVdHpHS0lQODVKUDF6NzJEQUpacHR2TlEyMnA1QQ?oc=5",
-        "kind": "nyhet"
-      },
-      {
-        "date": "2026-12-18",
-        "title": "China's 10-Year Treasury Yield Falls Below 1.5% as Betting on Rate Bonds Becomes Institutions' Consensus Trade",
-        "source": "BigGo Finance",
-        "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5kUkZVeXBEQVFwZmVTMmNZOFhEdHJXR1dnOHlPekFLVm9lMFJMeDVreHM5UEtkWXZVLTA2MFJtbW4yRldOLXdrdmR6MnB0TFBvVmxCbHc0Ry1oMENWN05ieFhnUDJhcTNjQVhKWTYzaUNObU5JT1E?oc=5",
         "kind": "nyhet"
       },
       {
@@ -923,27 +944,6 @@
         "source": "재경일보",
         "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBkSmF1M0N6UGY4S1g2R2Y0TkVfSHJIY0xCLTFhdXV1SFVyWjhKYWtPOUFodGpyYTUyOTBrTndmWmYtOC1hc1dXZFBUSFNRdTZjYXlrT3Y2Z1I1aWlhc1ZxWmRn?oc=5",
         "kind": "nyhet"
-      },
-      {
-        "date": "2026-12-16",
-        "title": "US 10-year Treasury yield holds at 4.84% as investors seek safety amid stock market sell-off | Hindustan Times",
-        "source": "Hindustan Times",
-        "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNRF9kcE9jcHR3VlhoeTBIU1ZLUlUyLTAtUlVZMG5BT202eEJhX1FvUmg3REZ6WGxrQXcwWjBYTTd5X3ZCNFdJcFlhdmJoNHhNSEltT19HY2RHbnBLNVZIMm5CWlpDRFFvQ080OUFEbzd4Wl9Cb0dLUUVOaTRuZGpfTmxVMXJZRFlGRmxoRGhLdjU0VFdDX013N01UNXduWWkyVTRqOWxsRHFoQTBqVU1vT3lzMWFiYlZ3encxOUNfQjB6SFlFQXRzQUZDVERHY0R6YlRoVXV4Nm5TdExYVkhCUHBUeUV4dHA2RGpZREVoNk5sYWvSAfgBQVVfeXFMTUJqdjhzVmJDN2RVWm14Vk5fdXdLWk8zOGxWYWJ1M1o3VW8yb0RaNmtaYnBMWTVSbzhyOVRiR25YVUdoSlVVZF83b1ZPUDZWSlFOYnh3Y1dzeERySkNaVkt1OTJBTkFBUjlndjFWUk1PUkV6dEtwQWNrNTNIX0JnbWhUbnRZRV9abTJiQ2FMMEw5WWtycGhxdHRSMlRGY1k2bVgtT0NfMWR6Y3ZHNXB0YVFJdFl5RzVkQXZ4U2FlVUZ3UnAxbEJZM1VmWjdqVUFyd2pmd082N0F5dkhSczdfcVR5NU5nSHZGRXE2TzQ1Z3BaZEhkOFJMcjA?oc=5",
-        "kind": "nyhet"
-      },
-      {
-        "date": "2026-12-16",
-        "title": "Treasury Yields and Lending Risks Drive Mortgage Interest Rates",
-        "source": "Legis1",
-        "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFAwRGN5ZXprLVl1UjN2RzBJYUd1c09DUngyQkVoTWtPZlhDeG9oTmRHWS1jMjlFZDhpUHFlMTBId2xydWI4WWtnOVdweXg3VnRSTW1EeFg5Z1ZvMkZ2UjdvN1VIdVk3Wk5qNWhRT1BQRVo1TjVYazZLSmdJU3pqUQ?oc=5",
-        "kind": "nyhet"
-      },
-      {
-        "date": "2026-12-16",
-        "title": "Stock market mixed as investors eye rebound after selloff",
-        "source": "TradingView",
-        "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxObzkxWmlISS1FSXAwWW9EczZYSHRpRW5taDRRTk5ZTUpaRGlBN1lXbmpFRzNnYlVnd1ZCWnlvSmlDN1NUdmZ3S0hjaHVuaUppa3VDQWEtVlRYYUpjdTRWeVREVmlTS01MS2I2NlVHVzhhcG5RR2FSV3hKbU9HaGp4ZDFCR2J5TUpMcDluWlBHdFo0b0trbW1qWWtmV1NJZW83MUl3UW15WmtHYTg0ZlVFdFJ0OENFZkMxUC10dA?oc=5",
-        "kind": "nyhet"
       }
     ],
     "spx": [
@@ -1008,6 +1008,13 @@
         "title": "Should You Really Invest in the S&P 500 Right Now? History Offers a Clear Answer.",
         "source": "The Globe and Mail",
         "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOeGRIZFNLRXYwWEc2ZTVLWFI5WlNwN2ZJWVY1a3VqVnk4MW9vU2tsVWcwT1lHMTRud3ZQeDlVczJBSVZzQVZNQ2hnUk5rUk5mVkZwOHI3UXdDcGF6N3d4Zm9LTGZ6R2ZJQzV3ang1Z0d3dnRKZTFfM1M3dlVWYkd4SmptM1FlN0gxdjNLek9COVpSMlhrY3ZUTUUzRXZROHN3TjRWdzBNMWwxM3lJdWpkdklBMHZSc2FmTGlFSmllNmFmaldSN1BsUk5xaWY5NDROa19uS1pGekVWNEFPdDFESUdib1RhMk1ucGVhX1B3SEJBempUWUt4dQ?oc=5",
+        "kind": "nyhet"
+      },
+      {
+        "date": "2026-12-20",
+        "title": "Should You Really Invest in the S&P 500 Right Now? History Offers a Clear Answer.",
+        "source": "The Globe and Mail",
+        "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOVGNnMHl1U2FRSGVVeG9ZaFJ0US02OXpFWGxhRVFoRmEtc2xlTVFEbkRFVnlRcnF0ejBGaUpVZzc5VjZScmx3dE5DTDBHeTZnSUVYbzdJeVJ6NHZDU3RyVUU1VnZMRFkzTUFycHdHSGF1Ym5Ibi1hWlltX3FFU2c5TzNkUEx6eEdqWThrdjJ6VWZaRmlZa0VTdlliN3d6akRfNS1teVlCRk4tRFFBVVdUbnF4VUN0eWVBdXhRTW95RzhmdV9IcWwwajNMeWZObVN0bi1KdGE5MWQyTE1ES2tBNEZrTXRwMHRfZkJZVWx3?oc=5",
         "kind": "nyhet"
       },
       {
@@ -1219,16 +1226,16 @@
         "source": "The Motley Fool",
         "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQSlpTYklFb2c0elFJRjk1LXBGTTlCdFNJUnpHWVMtVnc4UWZ6eWRTdFk2ZWFqNnc2anRuN0tGWDM1Y1FBcGVvSDhsWl9YaGpZRkhSRnlKVy1YOVpQX2M5eWpkcnBzRnYwM19JYUU5NGV3LXloOWNYRW5fbzF4M0FWdTAtOWR5bFZMWVRnWElvaW5OT1Z0bThONXNKZUlTT0tLdmNmaDBvMk9BQ0tQaVVHMzRUMnA0WloxYkNxNm9WS2ZOUWVLTVdFWW94ZTNvV1Y2N2ZZU3U0N2NBLW5Eai1R?oc=5",
         "kind": "nyhet"
-      },
-      {
-        "date": "2026-12-18",
-        "title": "The AI selloff is here—but the S&P 500 is still rising. What gives?",
-        "source": "Livemint",
-        "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPVVl0SlczX0lDaFN3aFNpLUxyVWMxbHR3QV9oZk51VmYtRTliSDcxVDd2OVJSUUZnbzFLRUZEMTQ5Q2VxUHVvSFctaG1EWjcxOTJnYy1yNjBCTUxJOF8xTC0ydXdWUDJHVnR0SGJZTUZreGg4cXVuc1N6WU9zWGNNVm5xLWFMN2dVOVY3ejFIRUFTZ2ljQldCQ2tqT3cwelNZZENkSmQ1T29YT24xNWtrOVdESU9meHpHZkNIeTRBblVHTy0tTFp0Q2M2d9IB0AFBVV95cUxOREZ1bUk4T0xVUERDM0o3SUl5YjhIVGJFa1VIR3F6TzJ5T2ZWRDM5TU4zOU9ZLUpuYWNwZkpmaGZCWkpqNjZWQmI3ZDVLb1lOZG81TWVrZ2RCVGdIQVpEdkZDaTBmeVo2V0wwSHlTS2FwUGxnS2dDZ1Y2elduSGhCSURsYUhGQWZ0T2p2MzJTdWZ2YUt3N0M4M2VUZEFPVGxDX3otbG1naDFYZkdXUVNSeFZJcll2SThtdmNGbXZvY285ZGMtQTRHQV9id0hpaGJf?oc=5",
-        "kind": "nyhet"
       }
     ],
     "qe": [
+      {
+        "date": "2026-12-21",
+        "title": "US Regulators Shelve Bank Liquidity Reform Plan Amid Fed Divisions, Treasury Market Concerns",
+        "source": "Tekedia",
+        "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPZXhMSmF1V1lKZVBKRXcxZ3NOR0d2Y3ZkcFA1cGhXWWdjYkp4Ti04Zk12R1NESWl0bjRnSVByOURFaDNEWVpsYWs5SjVsNmhYNEJqSVpQXzNYdHE1V0tlS0VuWGRXdVplT3ZFRUtuakozZy1MLUZPR3ctUkhPQjJ6Y1E5MHNXbFJ1SWpyZllBSTBoN0NEcHlxdVhGaFMzVTVuUEFmbXREajBKaEswZnFlTDkyNVRUMzA?oc=5",
+        "kind": "nyhet"
+      },
       {
         "date": "2026-12-21",
         "title": "The Fed Tightens And Eases At The Same Time (SPY)",
@@ -1500,13 +1507,6 @@
         "title": "When Rescues Become Routine",
         "source": "TyN Magazine",
         "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5MbFNpRDNidGV3Wm04RTJWREI2RjkwS0JfZ0ZrWVc1ZTRaX0YxUzhKREp6RnB6RUw5cUl3RmdRSTZoREM4LWlQai1YYXUzSUp3U0t3Sm54NmtkbWRhZGhWMlZR?oc=5",
-        "kind": "nyhet"
-      },
-      {
-        "date": "2026-12-13",
-        "title": "New York Fed Resumes Short-Term Treasury Purchases to Bolster Banking Reserves Ahead of Year-End",
-        "source": "5 Towns Central",
-        "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOM3ZEWElveHpQdDFILUNCZUpDM1NROS1TbC1rLXd5MnVJYW1QRTlWdFRSMkI1cTdIX2IwRVFQVVNKeWJ1ZTlDSzg0U0pKcEZQUklyUkVjMjdRQ1hLeVUzMVk5bzIwTE1uSUh4YmhIektSSXFHSFdyYkdFNnhZcjYzRkx1X2FENnJ0V2NuX2FsRURha3dSYnNPTmg1azNMT2diRVVWdWtjSXRJdWdYWFlaU1hWdFNpTi1iVE9XekRJeTFiemNZVUpuLVZVcEpiam8?oc=5",
         "kind": "nyhet"
       }
     ],
@@ -2387,6 +2387,13 @@
       },
       {
         "date": "2026-12-16",
+        "title": "Morgan Stanley estimates US cloud giants will spend 67% of revenue on capex next year",
+        "source": "Crypto Briefing",
+        "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBob0ZkTkw0NlpRSXJKVmRkVUd3ellpQWVUN2xKTHpiODI5T3JQbU51bnByUWxHc3VqNkdZRDYzVXlhaW1RWDJidVNwNlJySkU5UDZ5eUdRVjFtNy1pdmVTeC1xc2pwX3NWU19XR0xpZ0NPM1V4RXk2T2NNRWVpQQ?oc=5",
+        "kind": "nyhet"
+      },
+      {
+        "date": "2026-12-16",
         "title": "Has the Bubble Popped? (FvF Ep. 219)",
         "source": "Carson Group",
         "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOTWJpcWRIWGJ2VW93ZGNFVUFaR1BpcG9IN0tVTzdxS29GdGJkeE05QmMtSENJdmVoWXh5NWE5MVQ2VzRzQWRMdklhbzQ3M3VDYWdnU05uanJBSF9lc2RIZHozT0xGelBBZkVqSGhjRUc0TWVrMmdSWWdPODMyYjZTMg?oc=5",
@@ -2488,13 +2495,6 @@
         "title": "Hyperscalers “Will Spend a Trillion and a Half Next Year,” per Paul Christopher. Mark It, That’s Great News for Nvidia",
         "source": "TIKR.com",
         "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxPeVM5cGg3c3J3QkdpcVZvZExIdUxHQzNTUUFIRy00SVY2dEtvMGlMdEpDSHZ1UjV6U29ib0k3ZkxvcFN1RFB4anJ3ZEN1TGxKNGNkRUNEaGZtb2tBTGNtY0Fwa1hCY196SkM2Vi13LXpOTHFLcDluYzNrQmJNYnBGT2taRkhNeDZQTG91TzgzUnlNN2pDX3prQnJlT0Vic3c3UHFEMjJJTmNLRFdzM2VacjlEMVBnZVVlMW85a010UlBiaEdZYlNlUlVESEVwRzc4LW1IT0lXTFFNSGozR3ZDeG1ZU3gzTmxsa19MWlpQVG5lZWFhZkdkV2lOejhDdHhDdjFvSzNzbDI2LU0?oc=5",
-        "kind": "nyhet"
-      },
-      {
-        "date": "2026-12-15",
-        "title": "AI “CapEx Is Already Rolling Over,” Warns Schwab’s Liz Ann Sonders. That’s a Problem for Nvidia",
-        "source": "TIKR.com",
-        "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxORHBCUzhqUEZSSXFULXRJMWpvYkwtVDRfSXlKSGM0ZnVoSWx2YXQwQ2ZTcXNzODhLQThVa25ZNXN5cUpVNVlhbGZVb2Z1NGkzQ2I0SGVseEVlcHlRRFFRZjdpaUd6Z2MzSU1JdFQyc1FZUkNvYk9QdWQ1a1NGNnh3Rk1KSi0?oc=5",
         "kind": "nyhet"
       }
     ]
