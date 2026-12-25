@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-25T10:45:07Z",
+  "generated": "2026-12-25T18:47:55Z",
   "sources": {
     "karsan_Google News": "https://news.google.com/rss/search?q=%22Cem+Karsan%22+when%3A14d&hl=en-US&gl=US&ceid=US%3Aen",
     "karsan_Apple Podcasts": "https://itunes.apple.com/search?term=Cem+Karsan&entity=podcastEpisode&limit=50",
@@ -673,6 +673,13 @@
         "kind": "nyhet"
       },
       {
+        "date": "2026-12-25",
+        "title": "Rate Watch: 10-Year Treasury Yield Closes at 5.02% as 30-Year Mortgage Rate Falls to 7.15%; Pasadena SBA Loan Costs $100.12 More a Month Than in December 2025",
+        "source": "Pasadena Now",
+        "link": "https://news.google.com/rss/articles/CBMimwJBVV95cUxOZ3R6NGt2bEZDaTlmWlZXNTFELTNHejJoaTZial9YMkQ3azFvMTJCU3cyYmZwYm5raHZzTzlzZDJhQ2pJWDBJa1FQcmNsMzZZWUVRcWQ5dVUwNjF1WG81TzdGU1lTUWVsUHdyMS1aZmJrR2swRlpIQzhUdG1fV0xhZWZ1VmlPX1cwbTBDRk5DUGN1aHpxMjdOZmJaNVdmeDh0WlJQbzlZUE5GYXIteGlOdmZ5aEVoS3hMMzdoLXN0WndUZE5oeXVsa205TzU3akNzNUhDYm92Y2pjelJiOFBFbGxyOXZFdVk1ckQ5ZjE5WGpIMFlHUG5uVkRIWlMzTm1LODNIZGxVMHk5eGdBMlhVbmp2OHVQdVBhV2hZ?oc=5",
+        "kind": "nyhet"
+      },
+      {
         "date": "2026-12-24",
         "title": "US 10-year Treasury yield rose to 5.03% as Nove...",
         "source": "Pluang",
@@ -695,7 +702,14 @@
       },
       {
         "date": "2026-12-23",
-        "title": "Treasury Rates Today: December 22, 2026",
+        "title": "US 10-year Treasury yield breaks 5 per cent for first time in nearly two weeks",
+        "source": "China Labour Bulletin",
+        "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNR2lORzdpWkJIb0Z1UWV3bHhIQWJkZVQ0d2I3QlhaTDZyYUFZQ0lZSWFNdlRTQmFhVWZfaXIzbVRTV1N1cGZEaG5RTENfQlowZWQwbWxTSEZtdmpTYmxBRHFjeUR4b3c5N2d2N19ubGptNUdoUmUzVWpsZURVNEFKQW9uUGx5NFptTjlTMDBBa1lQU0gwaF9wa29VNklMZTQ?oc=5",
+        "kind": "nyhet"
+      },
+      {
+        "date": "2026-12-23",
+        "title": "Treasury Rates Today: December 23, 2026",
         "source": "Forbes",
         "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9yck9yOUFWR0FpdE9oMU00NGZWMVVrb25MOWxBWmRuU3Ztc1FvdGJZZlBMXzZwUnpPQVp5Mlg4UzFwX2VZTG00SUFUa3p0VVoxRFZOY2M3V2N3R1ZlLXhCdVVpWHNKd2s?oc=5",
         "kind": "nyhet"
@@ -905,13 +919,6 @@
       },
       {
         "date": "2026-12-21",
-        "title": "US 10-year Treasury yield breaks 5 per cent for first time in nearly two weeks",
-        "source": "China Labour Bulletin",
-        "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNR2lORzdpWkJIb0Z1UWV3bHhIQWJkZVQ0d2I3QlhaTDZyYUFZQ0lZSWFNdlRTQmFhVWZfaXIzbVRTV1N1cGZEaG5RTENfQlowZWQwbWxTSEZtdmpTYmxBRHFjeUR4b3c5N2d2N19ubGptNUdoUmUzVWpsZURVNEFKQW9uUGx5NFptTjlTMDBBa1lQU0gwaF9wa29VNklMZTQ?oc=5",
-        "kind": "nyhet"
-      },
-      {
-        "date": "2026-12-21",
         "title": "U.S. 10-Year Treasury Yield Breaks Above 5% Again... Will the Santa Claus Rally Fail for a Fourth Straight Year?",
         "source": "파이낸셜뉴스",
         "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE0xcS01Uzd2Ymk1bUU2LUItZmJXWHp0TnFqeFRhWDlFOGdzUE9QSWNHS0ZDd3dscHpXVGl0d0QwU3BOeUxPOUlWUzg3X0ZLRHdqMzBsSWlNWVM?oc=5",
@@ -937,13 +944,6 @@
         "source": "TradingView",
         "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPLUV5UlFEWXMyTmVSM2g2WGhsODNsVTVYZjJEajFQVG9zei1fcURTRWJmODVoSzFBXzBUQnlVUk1oWm94UlJXNWxlb25rYV9TelNBUmtoaGZsOGNwLWxHcHA0REpTU05CX1pxRXdCMU51TTJoa1BBRmo4VTUybThabllmQlJnNV92UHluY2tEXzdmR3FBczlZQTJkOTZBcFRuV2duRURwWWZ1N2s4UlU4MVhFaWdieEZlWHZOa1hB?oc=5",
         "kind": "nyhet"
-      },
-      {
-        "date": "2026-12-21",
-        "title": "Oil surges past $90 a barrel as 10-year Treasury yield nears 5% on Mideast fears",
-        "source": "CEO Economy",
-        "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOS2FWWnZBUm9kd18zNEo2aDRmdGI4LWY5bjdnTW9fd2Vac0hnNWwxTXZaVUxIWXFzRHBIWkotUVNJeXBLZ3pVNDlHUV9sMVJtbE1GTFp6R0l2UE9SQUo5dmdUam1ZRmJpaUJFZDFrYUV3N1JxSVk5bGtUalJiWFo1SDZvUUYzUDU0Nk53Z1ByNUlRS3NpZUk4cURRLUlacXZZbFF3?oc=5",
-        "kind": "nyhet"
       }
     ],
     "spx": [
@@ -952,6 +952,13 @@
         "title": "The Stock Market's 3 Biggest Risks Heading Into 2027 -- and How Investors Can Prepare",
         "source": "The Globe and Mail",
         "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNMHRUTmU4dk5xVm1BNmtCM1cwLXZQcjdtZWlJTlN5XzItWlVqeWxOTE1oTVhUQmxLQzJuUVRYblU4eDZzNHVCQ2dnYlZycGVXRUxKX3otOHJ4eTNHVW13cEFzUmNRVUhiUXlMYm1IWGxFMExzbmZURl9LaE1ueFlRdnJ3TnJ2Nm9FaHB0LXVEY19WSWZxT0NDdEEzbFdtbXpsaTVnVFNqS29mWmExU2xPbW1UeXU5a2J6TWI0clRsajB5MndiRDlqVmdqV1BULXdBNDVlc3ppdlhXTE4xSVQ3VHZ4OEJGUEliXzU1YV9kVkdubFVtMWcyTW43aUtoUQ?oc=5",
+        "kind": "nyhet"
+      },
+      {
+        "date": "2026-12-24",
+        "title": "The Stock Market's 3 Biggest Risks Heading Into 2027 -- and How Investors Can Prepare",
+        "source": "The Globe and Mail",
+        "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNZUpCNzc3dFA3dEJMNWdiNjk1SEpiR3FsNU9pU29hd25ldWpMZzY2RnFnM3VFZDJjcTlKVk5YVGhwUmJpWUxYVkRNel82RU41S29ja1ZOdVpJX1hJQnM2Z1ZyY0xVUTdRN1ZVS05reDdJTS1XUWh1bFRzZXJLZTJ6RUJGLWV5bFB1d0tmakhzaDFBa3FmQVZKcUNBaWtRMFZGeUNHZVBnN1EzclBEeXRaalBqdGlhNU5jNF82YkE2Yl9fbmVaZjFNZm1FTVdpaFNIdk9GUG1iVl9BVmtKc1VSdUplSS1GWnZZakxtZzd0YUJaOWM0T2RpS3JB?oc=5",
         "kind": "nyhet"
       },
       {
@@ -1219,13 +1226,6 @@
         "source": "The Motley Fool",
         "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPNkJ0cHYwdXlDcG1uNzVFZzdPbGh4a25zTEp6Tm9NX1BLWFRYTmNRbHctVkJuNkw4azN6M0tzRWFQcTIwZ3p2YjRUTDI4cE0xTEVwa0JnQk9Pdk1jYUJ1OEtGQTFGOW95MTVuUElCNUxOeXVZT3BXT2d0RlE3SmZudDUzNVRPdGJhOWswRXEwcjFJSGgyaE5UaTZfYnhrX0dNb1hqU1plM0o2RldQSTY3NVBxcXFURmlYLWM1UEp4WTFDSWw5enl4NHUzVQ?oc=5",
         "kind": "nyhet"
-      },
-      {
-        "date": "2026-12-20",
-        "title": "The Stock Market Will Make a Big Move in 2027 if History Repeats (Hint: It's Good News)",
-        "source": "The Globe and Mail",
-        "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPUXBZV3dfWU1YUG9HWkx5ZWhnYTBhNzdyWHcyRUlVazVoZHdaNlFLb2phYzBtU2V1NmFrTlBnTFZKd0h4UUxqd3FXZzBjR0N3MnV3bFVuVVBUUGZwMjBNNkNfLV9xU0lzcTh6VkV4dnlQMFVxVWJsZXFhaWh1TnAtaEE0dUF0dmVlY3E0amJwSnhjQWl5a2ZPNlhWTVEwekpRRk9Ma25INzNhX1NJUlRqRVZGdVJjRkowM290MWpyZkY0b0l4YVhCbHB5UmtiUXVTVzd2ZG5yQWxlQ2x3dy01ajJWcXpxTnp3WjBvNEVJWlJFMGZDa3NUbmFPbVo?oc=5",
-        "kind": "nyhet"
       }
     ],
     "qe": [
@@ -1238,9 +1238,30 @@
       },
       {
         "date": "2026-12-25",
+        "title": "Hayes Sees Final Bitcoin Rally to $90,000 Before an AI-Led Crash Worse Than 2008",
+        "source": "BigGo Finance",
+        "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1lU3o1YVprWmhqd2ZkTTNmSlF4U1ZadUlDZ2taQk1ndHhqMnVkcnk2aGVyQXdMdmJ6aUFaSUhjanktOXJia0xmREZKVnpseVRlaUFoRzNkSG1yRVJ6Mmd5Q1dMeDJKSTRuLXlCdmdMSVF3QS1Ocnc?oc=5",
+        "kind": "nyhet"
+      },
+      {
+        "date": "2026-12-25",
         "title": "Arthur Hayes Says Bitcoin Could Rebound to $90,000 in First Quarter",
         "source": "bloomingbit",
         "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBTQzFBdjVrazJTdk5aUC10ZWpscGU0bmxNcVNReXN5YWJtODZOOG5uUDBVbUdpNndvcFNkaXJzMUZaUHhHemJGc283a1dVTEMxclZHOA?oc=5",
+        "kind": "nyhet"
+      },
+      {
+        "date": "2026-12-25",
+        "title": "Arthur Hayes Predicts Bitcoin Could Reach $90,000 in Q1 2027 Before a Potential Market Crash - Hokanews",
+        "source": "Howl.link",
+        "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBZdW93Y3NqZmdaR3RLWVRzbUExTWZ0NUYxbnA1VS1zLTBUTHE3VE4yTFFvUVk1b05sblZF?oc=5",
+        "kind": "nyhet"
+      },
+      {
+        "date": "2026-12-25",
+        "title": "America’s Socialist Revival—The Fetid Spawn Of A Rogue Central Bank",
+        "source": "Doug Casey's International Man",
+        "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQS2FZdjBsLTByQUJKOUF4QjZKV2xQZ0tHSmlRS2xUWXM1a255bWl5RzV1VEYxY1JxNVZDYzlkQkl2NUJ6eG1naXJaUmxhSzNnZkozUkxlNzU1NDZWQ1Nka1luMzkweWR0eWx0Mzl5Ujc2d1U2OGhfcDRNbEVpc0RWMXgzamIxclhnUXdmYXQ3b20zXzk3emJfdWdYZ0szZmJ0MjhSZ0kwRDE?oc=5",
         "kind": "nyhet"
       },
       {
@@ -1346,6 +1367,13 @@
         "title": "Warsh Expected To Reshape Fed Process And Tools In 2027",
         "source": "Forbes",
         "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNaW9VRFBwZTFQLVFuRER5bVBVbGZVendDeGxycGRQTkZLY29uVWVBcllrOVZNMXhUdnVfVl9CU2F4TTRzRTdVN3ZIWmp5N3NUNnhhZzFjQ0pKclR6cE1RVzliNUdmU3hDdmRXbV93T3FtYWJNTkRFTHUtNWo5TFI4ZGZuYUNLX2hxTWNydEJ0U3RTTHJVcHRxVVB5THU3aUc4ajBRN3MyeS15SGc?oc=5",
+        "kind": "nyhet"
+      },
+      {
+        "date": "2026-12-19",
+        "title": "Real estate stocks rise alongside broader markets; 2027 may hold positive surprises",
+        "source": "TradingView",
+        "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPbThZXzQta1BOQWVKSFNweFNiampqeDlMaFU0dVNhb05rYVM5b09lSnhzVGk4NTY5bkQ0QWR0aVBnamQ0MnhZV0dHY29qWGtSUUFVanE1RnV3VUE1OTF0eGRPd2NlQ2IyeWxRZVlpUHFrVHFwQjl3M05tT21lckhzcVVNQ1ZDRzdNV21IWkxJR1pmQVFPTXU2WFZwX2cwUnVrNkZkTmJSU240WVFFQWJEeVhGZFRCLUw0R0hKc21TT1BZejNWUjZPVEthYzV2bkkyRWw5bjdjSzFNQk9oSkE?oc=5",
         "kind": "nyhet"
       },
       {
@@ -1479,34 +1507,6 @@
         "title": "💥BREAKING: FED Balance Sheet GOLDEN CROSS! Last time this happened, QE started and Bitcoin exploded 🤯",
         "source": "Moomoo",
         "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQQ3V5dHhndUNMY0ctbzhaakhPVE55Y3p0MzdheU84amdjU3VYYUgzUVgtcVJ3Q29UZjB4cjViRkNfNUh6eng0TW1FdTNSVi0tdFV4Vy1MbDd5NC04NEN0Mk9VQXVQWEQ4LXd2S0xIY1lHZkpkV29NVXh2SjN3X3Q0NUtjUFFuT1FpUF9VVG5rUzBtZkFzUEVKVk50dHBNeHQtRUN3SF91OUpxT01uRGVhZmtrRm0zOGxE?oc=5",
-        "kind": "nyhet"
-      },
-      {
-        "date": "2026-12-16",
-        "title": "Morgan Stanley’s latest call puts new spin on Fed outlook",
-        "source": "TheStreet",
-        "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPVkI0OUJpWjlZYnFNRTRna2M2NUl1Tm5XN0doT19OMDA5cnh5M1U5NTZsLVFhRUYyVTQwdldiWUIwck9QUGxnTUROR2ExTTVXMGtpa3dEeUo1LU5od2E2Q2k3UlgwMjRubFFJcGhHQXNCX0s1R1YyaTRPYWJBSk9PVnNfTUZGVGJsaktiUE9MUVpKNlE?oc=5",
-        "kind": "nyhet"
-      },
-      {
-        "date": "2026-12-16",
-        "title": "Kevin Warsh's Fed buys $10 billion in Treasury bills: what it means for Bitcoin",
-        "source": "CryptoTicker.io",
-        "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPUUNwQm1YRlNLQ3pvS3QyOGZrbEUxOEhvdEVUZU15TFl2QlZnNTc3ckpsRjA5SnJSV3MxbXYtMkVDdjVYSEkybW5JdmlMZDZsU1VfSkF3SmFTa2NWRzY5dDBfSnYwd2x2dDZGSV9NNFhwY3hjeFozQXRrcVlNVGcxeQ?oc=5",
-        "kind": "nyhet"
-      },
-      {
-        "date": "2026-12-16",
-        "title": "Is the Fed Underestimating the Risk of a Rate-Cut Pivot in 2027? AI Stock Plunge Stokes Fresh Financial Stability Fears",
-        "source": "BigGo Finance",
-        "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1jYTJma1BReTdNMmVxeEZOZThGaDNtSFJiMndCRGVkcGlkYlEzdHZfUWUxTmljLW1ReW1pVWd5SExhRjBubEFmOUhaRm4zb2F4N1FQaWRzUHpQWW0tem41TTBKcmtHZ0g5QUx5Wncwbl9FUzF5OGc?oc=5",
-        "kind": "nyhet"
-      },
-      {
-        "date": "2026-12-16",
-        "title": "Fed's Bowman won't commit to 2027 rate cuts, warns of AI data-center financing risks",
-        "source": "CEO Economy",
-        "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQdzlXYmoxbGo4dG41NmJRUEtvME1EeC1CaUttR0xrYzJsZXFNbVZLMXFzdXh5Qzd4dEhmZmtmakF1LUw4aHdnMDZaSzFXY0V2LS1NZVc5d1lsME5MNEtvRjc4alRndk9SNjVfZnlMZERVcDFKZUkwR2FOVDRLYVhyUDFXS1o5eWd6ejhINzdGZlloWTBrR0VIZnlOMjBZWms5MnlF?oc=5",
         "kind": "nyhet"
       }
     ],
@@ -1944,9 +1944,23 @@
       },
       {
         "date": "2026-12-25",
+        "title": "Tokyo Core Inflation Rises to 3.1%, Putting BOJ's January Rate-Hike Window Back in Focus",
+        "source": "BigGo Finance",
+        "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1qdHhkaDQ1aURoOXA2QmpYZ1loYXpCY1cwT25TYzBwTlY0ZUpjbmJYbXE3U2N4dnZEN3JoYWVLRGp3MDBEV0FPOFdvUFR0Z2ZibE9iLVJWRW5fV2NObFI0cFFuRzBIMXdnRTRZUEVQclBZcEQ5emc?oc=5",
+        "kind": "nyhet"
+      },
+      {
+        "date": "2026-12-25",
         "title": "Tokyo Core Inflation Accelerates To 3.1%, Keeping BOJ Rate Hike In View",
         "source": "BusinessToday Malaysia",
         "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNa29hYzRaek5uN1gwVmNBMzdoMEZIenN0dS1WZnE1MndRa0hIZUpTVnBlVGprMnpRN0VqNW13bkp1STRuVmtNVzQ5WnRyU0U4TWQ0T1hDYTFWeU4tRmU2SmZvQTVTYzM4YkZUYmIySDZVQ3BEWnJhdnJCcE5vYkwtXzliRXRvdGNhQ0pHWXVTX21vSmRIN0VUekZjUHpXMDZ5VG0tM1FPeVlQQWthdV9LdllNRFk?oc=5",
+        "kind": "nyhet"
+      },
+      {
+        "date": "2026-12-24",
+        "title": "U.S. Treasury Market Braces for Twin Events: Buyback Expansion and CPI Set Up Tug-of-War Between Short and Long End",
+        "source": "BigGo Finance",
+        "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5CWWtncDJHeU03Y0lzQWUzcE4tZm1vZzFsWmY3UzM1RUVnbkY5a2QzcHlmdDVuc0U0VXhrT2FkU1picmRsbVJkUGNXWkttbFFfb3VleHRkN3UxN1I5ZWMwQ2Itc1h1NHg5UWNCYXVoU3QtVzNMQmc?oc=5",
         "kind": "nyhet"
       },
       {
@@ -1993,6 +2007,13 @@
       },
       {
         "date": "2026-12-22",
+        "title": "US Dollar Index Price Forecast: Fed rate hike bets sustain further upside potential as rally pauses",
+        "source": "www.tmgm.com",
+        "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQbmdEY0hSTlhxYjdJTVhjZFpLNEdMTE5NbXkxbVJsdy11RFNUWUpTNkFPQzNlZG14cnZLbWhEc2xTc1VUMTROTXVfQjJzRHhqODBiNnlxYWIzcTJDVnNRSXFNR3BXbGY4aEs3c1ZlZEotLTRTa1Zab3ZzelRXNlROcEJYZkxZcXNGUVB1RGNrRzAtWFVoRUwxdjJXZ0tNY284RDZhVU5ScWZLSlQwbGhKNUNvUHdQdk9haWtmaEJtdnlOclhlNmMtZ3hCSTZIcktrQUNPN2JrZlFMMHl6R1NBdE0zVHlkRzFIQU9xZA?oc=5",
+        "kind": "nyhet"
+      },
+      {
+        "date": "2026-12-22",
         "title": "U.S. August core CPI rises more than expected; market bets on Fed rate hike next week approach 90%",
         "source": "BigGo Finance",
         "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBiWW96SW1xYTBpOWVVTmNXSUIyRVpvV1FXVDBuWXF5NEtWNV9hQnVUcXRGTEFub2p4bXJnbnNYaTZfSFdPb19YQTlVTDFybkVybXdGbkFvanlXZWpKWVZPLVFoNlcxaHZsbjVjVzhKVUl4V3hxVGc?oc=5",
@@ -2010,6 +2031,13 @@
         "title": "Crypto Market Awaits US PCE: Can It Trigger a Christmas Rally or More Downturn Ahead?",
         "source": "The Coin Republic",
         "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQdlRibkhhNEJBQXFhdUNUZjgyWFBRcHUtWkk1cTdxSXhtcU5uQTluN3FUaG4wUVgybTFVQW1WenVVeVMwcmJQQTAxZHQ4TUNybmljVzV3aTV3ZnhVVmQ1TlFSWGNHaUZyMjQzb21wdTM5ZFA2aFVhYWJiZE80VXNWWk1HWXhzU3dqMHEtY1dZeEZKb0ZKaEhEOTVSZmNxQXg2Zlp0VTUxUWVmN0hPM1NRMDRkSUVTRkpRaWZJSng1MUxwUdIBxwFBVV95cUxNSXVueFhtcTJVR1ZMM2tjb3lRWWQ4UDRGT21mSkU4MjlxTzFTUlVHMlduVm1ZNlB2Q0RyNGVBb3piaWgzS3M3TGJvUGFzZUtJb2xWa2JEazdoTmg4dkdxREhvbnJOT0tVdXZxVE8xRExkdG1IR3pSeXoyOWxVSV8wZlktU1hxaVBlOXhYa1lNekZjMWRoQjBlVlExaG5FZUgya05QSnFqdktFaHBURkFmdGI0NUdEX3paZjFMVXl0cHM0ZnFrcFZR?oc=5",
+        "kind": "nyhet"
+      },
+      {
+        "date": "2026-12-22",
+        "title": "AI Boom Stokes Inflation, Pushing Taiwan's Central Bank to First Rate Hike in Ten Quarters",
+        "source": "天下雜誌",
+        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA2bGlweDBSMEF6dFZQbVRSTnUwX3ZudHRnY0tsN2N4SFoxM3VRRkJNSzRkc0JfbXdpYWpEeEJkVmNyVDl6ejRrcXRQYUxaM3BqVERGRVJETm1yQjE0SlJvQXdOV2pYaUU?oc=5",
         "kind": "nyhet"
       },
       {
@@ -2186,37 +2214,16 @@
         "source": "TradingView",
         "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPTkpwVHhxUEw1M2xfMlVGdGtBWjVEeGJlOUx3dDFISTVGVUJVUktGWE5PZktPdWcyczJMc05MaTJ0anNJSTY4LTBjRlUweHM5U05DOURzeWQ5X3NoYXRmWEdpT1VRWWNiTl9VbU9GX1ZqVThONXZrQW5lSDVUQUhjLTdDWFV5TXpQU1oyaE5sT0kySXNnWDZQNWN1UHZsRnRxbUdTVG5mbllzWGEyVWI2eGRLbE9SSWU5elpYRGd4ekJlR0pKRTVlbVhHSXlNRzlx?oc=5",
         "kind": "nyhet"
-      },
-      {
-        "date": "2026-12-17",
-        "title": "Canadian Dollar Loses Support as Soft CPI Trims Rate Hike Bets",
-        "source": "www.stonex.com",
-        "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNdmxfOTdEbmMyTTVkN1RhMHd4SmI3M2M1TEhyR0NBck9EOTZ2eTlZLTREQTR1LXV1MURfV2NwMHRLeTdQenpoRUs0NlZoa3RfM0Q5b2hqdDVUUGZJQVlvV1pHZGdRRmROQXllM2ItTkNFeHplRzc3RHl0U3BJWHNaQldiblNvS1RQYTAtdl9IUlZtX29jYjlDY3BVMi0wUDlyTUU4?oc=5",
-        "kind": "nyhet"
-      },
-      {
-        "date": "2026-12-17",
-        "title": "Bank Holds Rate At 4% But Says Increase Could Happen ‘As Soon As February’",
-        "source": "Forbes",
-        "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOa1EwdkZDcWpXMC1ReE9QSngzeXdHdG1uN2dUUjB2b1gyMkx4MHF2NF9UZDN3ZEVJM1ZjWldVNDRHLXFBeGlIOW1ILTJFVF80Q2lnTURLSGgyNjJ3Z0dsWE40cEs2WHE1UmcxZVlNaTItTGx4TnE4Sk1HblR5TXFjQlAwNXdZdTBFckpYaA?oc=5",
-        "kind": "nyhet"
-      },
-      {
-        "date": "2026-12-16",
-        "title": "US dollar forecast: Fed set to deliver a dovish rate hike?",
-        "source": "FOREX.com",
-        "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPZTFBM2FOUFZOcXZDckczNlJ1dFh3Y3RqcXdwNXU4VldMN29ZSkNQWHdBQTRXR29mNDI1anRJbFdRV2NUMjc1RTQwbkRxbE5RbVhKQXg4MjFNSy0wOGhPRzNfSUlLekFZTXpPNGNIQ1JLVjVoODY5ZGRzOTIyUDdGdVpmM3RGMjVQMzMzTjFMSTl6eVI1YWN6SU9fZ2wySUVRM1ZiNkpB?oc=5",
-        "kind": "nyhet"
-      },
-      {
-        "date": "2026-12-16",
-        "title": "UK inflation sticks at 3.6% ahead of expected BoE rate hike",
-        "source": "Reuters",
-        "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOMkRyS0FtSHkzcXF0d2JmR0tjbi1NU1JpUTVZMUJnQzZvX0VWNlBNMkstcmFrRTlFd1V5U1lWSEpUalFpQWV6elBxbWtYX1lha3gxaEFDUWtFSElaQ3NRSGhFb2xDdFNNN2l1a25Vdmc5VzNvNkI5Um1kaktkcEY2Z05SLUZCbloxbWp6YU1ZREY0dw?oc=5",
-        "kind": "nyhet"
       }
     ],
     "ai_kreditt": [
+      {
+        "date": "2026-12-25",
+        "title": "Opinion: A Capex Slowdown Is “Enough to Send the Stocks Down Another 25%.” Nvidia Holders Need Hyperscalers to Keep Spending",
+        "source": "TIKR.com",
+        "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPWjVKNUwwSnc1WHpTRW84YTlQcGxyZ0tPekpuQnFCTy1xcjFpVVZUM3VkTGJWaGtiaElBSWlWVl9qTk9zU1JzOHNDLWhmc0xMQmZoTjE1dVdmQ2hLV2xGb3dzXzRrU09lSUxlRl9sS1M5WGQ5TFh2MVlRU1ZBbjd5aWwxVUFMb2xBeWF2bzgzemhZVkpMV1dGMmIyTTNpeFlsZ1dIR25aTHpSN2JZMTJIZ2VKVEdmVjdKMzAwUDJLM1RRZERxVmJNYlJSYjBrUFZpbW5aUUdWcjQ0NV9pazBqbm16V3lOS3d0NGZjekN3dw?oc=5",
+        "kind": "nyhet"
+      },
       {
         "date": "2026-12-25",
         "title": "Morningstar Sees Capex for Six Tech Giants Including Google, Microsoft Reaching $1.2 Trillion in 2027",
@@ -2488,13 +2495,6 @@
         "title": "Morningstar Warns AI Capex Growth to Decelerate Sharply in 2027, Nvidia and Micron in the Crosshairs",
         "source": "BigGo Finance",
         "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE41TU45dzZmRF91cm9lQzEyQ2dGb3lqZmxFckpzdndHWGhhWm51eDJmXy1Ra0pNc1ZLYjk3V2tzdkpEa1JjNDFuVVR3WHg1NXI0ajZXc041dnJUczliNXlwMkpNc1lQNGNVQlg5STdSOGVDWG9pM1E?oc=5",
-        "kind": "nyhet"
-      },
-      {
-        "date": "2026-12-17",
-        "title": "Microsoft Corp Stock (MSFT) Moved Up by 4.27% on Dec 17: A Full Analysis",
-        "source": "TradingKey",
-        "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNeHJJT1J4VFlhRFk4MVZ3a2N1UjhNSjVXdFFlcjFXUGhLQlV2NXdrZl9HQUhlOTBHTDZ4Mm5IbnI4Z1dBQ0g5ZFZhY1NfSXVtZU5vSTRyLXpocWRBb3o5QV81S1o3Ni1uandieFE3ZlhKT0ttNFNmbmpWRUJFdGRmZ3AyVG0wRnd4RnIw?oc=5",
         "kind": "nyhet"
       }
     ]
