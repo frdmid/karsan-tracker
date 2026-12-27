@@ -1,9 +1,8 @@
 {
-  "generated": "2026-12-26T21:59:52Z",
+  "generated": "2026-12-27T05:57:20Z",
   "sources": {
     "karsan_Google News": "https://news.google.com/rss/search?q=%22Cem+Karsan%22+when%3A14d&hl=en-US&gl=US&ceid=US%3Aen",
     "karsan_Apple Podcasts": "https://itunes.apple.com/search?term=Cem+Karsan&entity=podcastEpisode&limit=50",
-    "karsan_Kai Media (YouTube)": "https://www.youtube.com/feeds/videos.xml?channel_id=UChrx0LQWgRhTuVqUXEbM6Cg",
     "rente10": "https://news.google.com/rss/search?q=%2210-year+Treasury+yield%22+OR+%2230-year+Treasury+yield%22+when%3A14d&hl=en-US&gl=US&ceid=US%3Aen",
     "spx": "https://news.google.com/rss/search?q=stock+market+selloff+OR+correction+OR+%22bear+market%22+S%26P+when%3A14d&hl=en-US&gl=US&ceid=US%3Aen",
     "qe": "https://news.google.com/rss/search?q=Fed+%22quantitative+easing%22+OR+%22balance+sheet%22+OR+%22Treasury+purchases%22+when%3A14d&hl=en-US&gl=US&ceid=US%3Aen",
@@ -12,7 +11,9 @@
     "inflasjon": "https://news.google.com/rss/search?q=US+inflation+CPI+%22rate+hike%22+OR+%22inflation+expectations%22+when%3A14d&hl=en-US&gl=US&ceid=US%3Aen",
     "ai_kreditt": "https://news.google.com/rss/search?q=hyperscaler+capex+OR+%22AI+debt%22+OR+%22credit+default+swap%22+Oracle+OR+Meta+OR+Microsoft+when%3A14d&hl=en-US&gl=US&ceid=US%3Aen"
   },
-  "errors": [],
+  "errors": [
+    "Karsan, Kai Media (YouTube): Henting feilet: HTTP Error 503: Service Unavailable"
+  ],
   "karsan": [
     {
       "date": "2026-12-22",
@@ -955,6 +956,13 @@
         "kind": "nyhet"
       },
       {
+        "date": "2026-12-26",
+        "title": "Prediction: A Bear Market Is Coming. Here's What 100 Years of Market History Says Every Investor Should Do Now.",
+        "source": "Nasdaq",
+        "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQeks4TXJESVFjSXlRM09LaFRXaTlwV2E0ako2NHlKWHZtTEo3TDlwRFNldDRwdEZZOUU1SDRHendVMGVDUkJMYWhVcERCSjhGbHpzRVdkTzdFMndMMy1RdXQ5ZE5UMmpma1pqamc5eHlOUU9pWEw2T2xpdjlieFBBTnd4Uk9WSHpnUUxtNnEyb2ZlX0lxQ0xhbUdvT2U1Rk1ROF9aMlVGdGdqVFc3aDIxVVQ4OXBXRnk2?oc=5",
+        "kind": "nyhet"
+      },
+      {
         "date": "2026-12-25",
         "title": "If a Bear Market Is Coming, History Says Investors Who Avoid This 1 Mistake Will Win Out",
         "source": "The Motley Fool",
@@ -994,6 +1002,13 @@
         "title": "Big Tech Is Dragging the Market Lower. Here's Why That Matters for Your ETF Portfolio.",
         "source": "The Globe and Mail",
         "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQT3N1aEtkS1BsSE83SV9IOGxoWVIzbTFWYjNGbmw0ZndIUXhZdzc4MTNjdUg5WFlvVGcxREtaWTVtcHZ6RUNUMHRiamk1ZjZoQlBiU1g4ZDhZTG52VUcyUmJNWTdGZWV1MllqdUxhMHRQVW9QM29FNUowUlVTNHFoLUhMRXk0R1FEcGxCMVRXMzJkMEwxUzh6TXJYcVJqYUVOQlE5a3p4TUdPVnZqbHBVb08ydmtubmVtQTNoSG5rWHB2dFJlNUlHSDg0cVgyeGpDWXlwVmtydnN5c1ZKM21BcjRrTUg0Vy1GTTM4Y0pZUXFKLVptLVp4TnYzdEQ?oc=5",
+        "kind": "nyhet"
+      },
+      {
+        "date": "2026-12-24",
+        "title": "Big Tech Is Dragging the Market Lower. Here's Why That Matters for Your ETF Portfolio.",
+        "source": "The Globe and Mail",
+        "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQYjZBdWxCdllaOXJpM25wcFJwOEVDdUxybkFObndvVVFsVkVaSEkxbDYwSmxON3JxQ0huVmRsaTB4MW44bTM2dWZHSnQzaG15T1Fkb0hXOVIybEJCbWNoUGlDY0QzbmhKN1pMUC1KTDZQeVNUOV9xYUZyRWptZm94VTZ3U3dNTFlUb3RlOUFLRGJCcm5JNFR4QURHb1pwdGk2aGx6eE1LQjdSYmdBbF81NWJsb01HbVZibExTeUs2VnBiazBXcmxCMFlNYU1ERU0zUkQzRGRDazlRb2VYRnlHcjBBUWIxaWgxSXhZVEJDYmFoMEdpSGhIeUxSVjlaUQ?oc=5",
         "kind": "nyhet"
       },
       {
@@ -1194,6 +1209,13 @@
       },
       {
         "date": "2026-12-22",
+        "title": "2 Financial Stocks to Buy That Beat the S&P 500 in Every Bear Market Since 1980",
+        "source": "The Globe and Mail",
+        "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQWHlQLWdhTjdjMlhOcWNrRURsbFhNcG1MLWVnTlpCZ2JfWF95SUN0cVNmalUyRWUxRDlQMXVyRUtKQVNscnlDU3lBMFZsbU9HTGhSd1NpNmxXRnVsa0lUZTMtVWJFbGpfdFoweVZHVk9PV2ppQVRabm5ocWFCeGFSNnlZbkhYRkRHZnh3N3RybmV1T29VWTBVZ1hkdFU2bUdycFRBYkJ2MWNpU2FuUXBVVzRWbGdqdmQ1TzNBYWM0VnJVZzFtYkhRQmU5WVpUUWxsQlZkc0xNTmNpbk1PVEdPV2I4UlY0cE51SkZ3aW1mbm9qVGo1?oc=5",
+        "kind": "nyhet"
+      },
+      {
+        "date": "2026-12-22",
         "title": "$500 billion wiped out from US stock market today: Why are Nasdaq, Dow and S&P 500 falling today? Nvidia,",
         "source": "The Economic Times",
         "link": "https://news.google.com/rss/articles/CBMihgNBVV95cUxOZHU4dEJVZF91X09iRWR3UkNVTE1Uc1JybWxpUGtoTFBnTmZsZlBnYVBmMzdKV3Q0R3gybm95M0E3TmxpS3JnZ09wWUxScjhTdlN0OUJpbVprNzJmWkVuVlhaTEZNb2dwaHhGbGhSbUFJcV93cFZYX2MzTlZmbnZxYWFkX084Uk1wLWhSTmNYenhSRW5LT3M2RWxiV2g1Y3FCRGUwVUFkdExHTDU3ZUhyT191UlhtS3BiYWZJNlE0aVI3eFVWSG5zUVlRZDlVSHAxV3l3a2xHZWNXUU84N1Rtd3VrMzk5bFZrdWdUelFHcU8tY1dZaGVucUVFYUxsbDhTdHRaSTcyVUt6RnBqYXNUUHB2WUJuSmVabFBCZU03XzU5MjNCQ2p5WnI3U25JUFpPVlN5T1dUOEJyMk5sUTdYX185ODZNbUZ6YURJR3hNT05aOEYwelY5ZU50djljeEVmQzVyUlZsSDlKeDktUjRCNmFwT2lmeFNLY25yNVN6TjdWb1ZLcFHSAYsDQVVfeXFMTXpCM1hsdUpialV1cElmTUdfSVRGTFpOYUNwTmtJOUZENjI2LWxpQzhtcXRRM3VwNnZRWHlwbi1FUmI2ODFoRFdBS3pCczUtZ1pTUFpkT1FwTGNVN182NFlLN1BCXzBZSUtaY1NZMXhNWVFkemVjdUMzOFIxQ3U5Q2x6OGZid3dmcDBCUXktVzVUY3hZSHRTWTVHWS0tUE1oM196bVJFZGsyUVA3OXo3YmEtdFFkUmtXdmgxcUVCZ2ttTXVhQ3NKeVIxczJtblRoRGd1bWF1aW15QTIwSEp6OFdhTTFrTlNiODZtMFdBdjh5ZWRsTV8xX0xqdTZrTUcxV0gzenNTdVdkVEF1RlBEaU55UTJ2N1Y3UE1aTzJic3V1ZUROaDV6d1p3aGVVTWNOc0lDdlZJY25MYnNtcktVbWZCcUNQbG4wWXdNTUMwT3FHZnVsSGo0NU5xZjhlX3RBSTI4RDNGRWhLaUNCaXRXLW9UNUgyWGR6U2l2ODRjRWpteUk0WF8tdFp6b2s?oc=5",
@@ -1205,30 +1227,23 @@
         "source": "BigGo Finance",
         "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5ENGVMdUhnQUJYRUFIUUJyUmliYnRXdHpyVHN4Qkh6U1kyeUVPTUNFdTZHdHBua19BUHJ4YVJISmN2aC1Fb09rak5vVE9RbEh1NWRVYXNJWV8tNGo0emF0MEFrWm90YXQzTHZSU3I4RHk0aGx1TXc?oc=5",
         "kind": "nyhet"
-      },
-      {
-        "date": "2026-12-21",
-        "title": "Wall Street Sees S&P 500 at 8,250, Forecasts 13% Gain Amid Rate and AI Risks",
-        "source": "파이낸셜뉴스",
-        "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBuNTlkNjdEdnQ4VDFqa2FVbkQ4VG8xSkhtdDJ5OUhTTElUNFBlY00wa2ltTDJXSDZhVlhHQWk2eEU5bm1mUzRnbFUxM2s2M2JOamdzSjNUX2k?oc=5",
-        "kind": "nyhet"
-      },
-      {
-        "date": "2026-12-21",
-        "title": "The S&P 500 entered correction territory twice ...",
-        "source": "Pluang",
-        "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQd3kyQjFiOVdMeHdhalJzVWd5Z0ZLbW1pX3FPOHJvdnd0M1RsT0VlN3ctOXVCNjBEMkVkVmxoQUU1R3VBd1h1V1FZNUQ4NjJZblFqX2lCMXQzeFVoQmNFRXJvYmhUaGRSUHptYlI4NGxrbzlGZFMweFNmUXZrWVJrU0x2VlgycXNRVVFkQ3lWOGowb2o2U1VrYVFMUjhqZ1U?oc=5",
-        "kind": "nyhet"
-      },
-      {
-        "date": "2026-12-21",
-        "title": "The S&P 500 Just Entered Correction Territory for the Second Time Since Oct. 6. Here Are 3 Reasons Why I'm Not Worried.",
-        "source": "The Motley Fool",
-        "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOLXdrMmE3U2t2MkV3ZmFXRURFSlRvU2ZON3RvbndQZDJxRmp1NGQ1Tzd0U0NBMVluMVJtX3NFMHV2OGVJLUU3TWtENjVMcXZrMV9pOElmZ3NPTm5tVG1ZWDJYRUJybHVDUExTQ3htVHIwNS15MWI1SmlrU1VZSzBER1prZ185MFBWZzFUcXhlRzRYNmJZOTdIVFNJNVhYZGdaT1FYQVYtQno2V0VEVmNYOEVnQmFvdTctdHhVbXZlN1Q0UHo0cl9MU3VfUXJ0Q3FleVZscXdpUVBuc0hMaGRYcU5rTm9kZHdtbkJMZDh3OUNfd3pzTlE?oc=5",
-        "kind": "nyhet"
       }
     ],
     "qe": [
+      {
+        "date": "2026-12-27",
+        "title": "Stephen Miran on Korea’s 20%-of-GDP Surplus: “I Don’t Think That’s Sustainable”",
+        "source": "조선일보",
+        "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNYWRsQThZSEo3VkVIQmFqcHlSQnFCZVFzUTNsbkQ0V1R4ZG00WlZDaGlwRXJZWUJQYy1jVWxxSDZKNnpfcWJNM3pJa19YbkVSaDR4bHZmd0tpMXFXWXBFZEh5aGpZeS05Tkp0SXdVT2lTdGotZjctY2Z2d0xHZWtDSC1WM2NtNTBic2o0?oc=5",
+        "kind": "nyhet"
+      },
+      {
+        "date": "2026-12-26",
+        "title": "US Debt Surpasses $40 Trillion, Overshadowing the Fed: Liquidity Dynamics Among Five Major Alternative Assets",
+        "source": "富途牛牛",
+        "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNY3p4NEkzUjlGd1lpT2Y2c2hrbU5ER01QMzVMS3VHemxrdWs5MTNqbFBnQjA5QWhkTnJNdk0xSFlwZUJOVmxZOS1XNzdpamFIczkxR0hoWjA4ZXl6Z0hNXzY5MnFLeEpMLUVfX2JPX1VlbFlVbHNlbTZ5UXk2TUZHNFRwM0RQZ29NemlvcDFHYU1OckhZVXRmSWYxZV9FRTNMc1ZSTUk4OTJYSVZGRDlVekl5OA?oc=5",
+        "kind": "nyhet"
+      },
       {
         "date": "2026-12-26",
         "title": "David Stockman Links Fed Policy to Widening US Wealth Gap",
@@ -1493,20 +1508,6 @@
         "title": "Watch Art Laffer and Doug Holtz-Eakin analyze Fed's rate hikes and balance sheet - Kudlow Weekend",
         "source": "FOX One",
         "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPTC1uUlhYc2cwQTZ2SVVXSmdDZFZPZTl4LUNtRS16TWlQTF8ydTNrU2gwcEJ1RE1lQXBWQk9vTlNnUTFpcVVfbXJkNVIzc2U4Tzc1WE9WUUNyQ2p5cDBBWU1XVVRmMUlDNkw3aENDWENIQks2bnQyRmh4aGk3bUlYRWcySVdrRDA1MWctT2hJY01zZFFkcmNYUzBhbnhzY1FkRUN4RVhpa3Q0X2t5bGlXRTZ1OERpcUFiTVI4SS1MdFZ3Y2lN?oc=5",
-        "kind": "nyhet"
-      },
-      {
-        "date": "2026-12-19",
-        "title": "Warsh Expected To Reshape Fed Process And Tools In 2027",
-        "source": "Forbes",
-        "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNaW9VRFBwZTFQLVFuRER5bVBVbGZVendDeGxycGRQTkZLY29uVWVBcllrOVZNMXhUdnVfVl9CU2F4TTRzRTdVN3ZIWmp5N3NUNnhhZzFjQ0pKclR6cE1RVzliNUdmU3hDdmRXbV93T3FtYWJNTkRFTHUtNWo5TFI4ZGZuYUNLX2hxTWNydEJ0U3RTTHJVcHRxVVB5THU3aUc4ajBRN3MyeS15SGc?oc=5",
-        "kind": "nyhet"
-      },
-      {
-        "date": "2026-12-19",
-        "title": "Real estate stocks rise alongside broader markets; 2027 may hold positive surprises",
-        "source": "TradingView",
-        "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPbThZXzQta1BOQWVKSFNweFNiampqeDlMaFU0dVNhb05rYVM5b09lSnhzVGk4NTY5bkQ0QWR0aVBnamQ0MnhZV0dHY29qWGtSUUFVanE1RnV3VUE1OTF0eGRPd2NlQ2IyeWxRZVlpUHFrVHFwQjl3M05tT21lckhzcVVNQ1ZDRzdNV21IWkxJR1pmQVFPTXU2WFZwX2cwUnVrNkZkTmJSU240WVFFQWJEeVhGZFRCLUw0R0hKc21TT1BZejNWUjZPVEthYzV2bkkyRWw5bjdjSzFNQk9oSkE?oc=5",
         "kind": "nyhet"
       }
     ],
@@ -1971,6 +1972,13 @@
         "kind": "nyhet"
       },
       {
+        "date": "2026-12-25",
+        "title": "Fed's preferred gauge of inflation climbs ahead of possible rate hike",
+        "source": "ABC News - Breaking News, Latest News and Videos",
+        "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQbFd6dlZlV25JVlBjcjRXWWdYUTdqd2ZBeG1WbGI3Z1dGRjhwN0pCWEJteUN2YVBvSHFXbHl2M3VPcS05WU9TTWlQaVpZS3BVTTV1Sk1kVTNDSXQyOWlMLUJOT1ViUnhGUnM0Qkhxc3BGUlFMeUU2aHVBYy1SQTJPNVZDZUJwWkdhLUVUdWZNREdxaHI2R1BROTZlbTliVHZCVFdUWGMzaU02UdIBrwFBVV95cUxPWE1jU1l6LVdTcGhmTWp6aUROSnFNX0tsQVF2Q0FRam85VGs4SS1CNlg3VUpSRF95Y0Z1cnRzdGtGOWM0YWJLUTNhRElWVTNaQzdjVHA3TzYyN25yOTlyMV9qZzhzLTRZNHlDMFF4emdVQU9UbGZnWnktMC1tNTFQUURsN1NxRW05TUhyNW1odXcwbWI0T2xnYXlkdXkyaXNpS0VXMGlVZDVHcGNpamkw?oc=5",
+        "kind": "nyhet"
+      },
+      {
         "date": "2026-12-24",
         "title": "U.S. Treasury Market Braces for Twin Events: Buyback Expansion and CPI Set Up Tug-of-War Between Short and Long End",
         "source": "BigGo Finance",
@@ -2003,13 +2011,6 @@
         "title": "Hot Inflation Data Raises Rate Hike Concerns",
         "source": "Yahoo Finance Australia",
         "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOM0FBVWFYUGZJVV9sSG1FVnZwMjdyMmpIVGZna2xFS25CbHp2NG9EQ0VxdElSOVVHenBoVktaQTh0TUQtbVY4MXA4NEJteTVxQ0NpRDRKRnNabGNfWXl2a3N2S0h4MFFIMHVhQ0NxNmRLSW9MSmV2V3draTdaVTB4dFdIUW1xZw?oc=5",
-        "kind": "nyhet"
-      },
-      {
-        "date": "2026-12-23",
-        "title": "Fed's preferred gauge of inflation climbs ahead of possible rate hike",
-        "source": "ABC News - Breaking News, Latest News and Videos",
-        "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQbFd6dlZlV25JVlBjcjRXWWdYUTdqd2ZBeG1WbGI3Z1dGRjhwN0pCWEJteUN2YVBvSHFXbHl2M3VPcS05WU9TTWlQaVpZS3BVTTV1Sk1kVTNDSXQyOWlMLUJOT1ViUnhGUnM0Qkhxc3BGUlFMeUU2aHVBYy1SQTJPNVZDZUJwWkdhLUVUdWZNREdxaHI2R1BROTZlbTliVHZCVFdUWGMzaU02UdIBrwFBVV95cUxPWE1jU1l6LVdTcGhmTWp6aUROSnFNX0tsQVF2Q0FRam85VGs4SS1CNlg3VUpSRF95Y0Z1cnRzdGtGOWM0YWJLUTNhRElWVTNaQzdjVHA3TzYyN25yOTlyMV9qZzhzLTRZNHlDMFF4emdVQU9UbGZnWnktMC1tNTFQUURsN1NxRW05TUhyNW1odXcwbWI0T2xnYXlkdXkyaXNpS0VXMGlVZDVHcGNpamkw?oc=5",
         "kind": "nyhet"
       },
       {
@@ -2275,6 +2276,13 @@
       },
       {
         "date": "2026-12-25",
+        "title": "Opinion: A Capex Slowdown Is “Enough to Send the Stocks Down Another 25%.” Nvidia Holders Need Hyperscalers to Keep Spending",
+        "source": "Yahoo Finance",
+        "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPQWVuZEVrX0RrMy1NbjluQW8yTThwaEdHTTFPRndmMFp1WFdBTWlSYk11NzZ4bVAwUTc3bTZocG5EUGEweXZOelRsdHZvVXEza29lcXdDUWVkeklDZHhfMUU0NzdpckpYekRCUDU1eWdLWUJyeE5rZER4MUlQY0d2YTJXcVJaaTFpSWd2bENFZ3d3YnZKX0xPZ0xsTW92Rm5H?oc=5",
+        "kind": "nyhet"
+      },
+      {
+        "date": "2026-12-25",
         "title": "Morningstar Sees Capex for Six Tech Giants Including Google, Microsoft Reaching $1.2 Trillion in 2027",
         "source": "TradingKey",
         "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQenRVbHlCenhBY0dqbFFVX1N0bV9jXzBTUmE3UXRyN21PcFlBSG5CcUJnQU1tdklESnNia3JPR3VQbUdKcnpVbVFaUHBaSWZHQWI3WnhlMS1vOHlBYU4yckxsQXBfRElrSmk1N0h3dGFUdFhUd2lkZVZpeE5hdG0wWGRKMGxWSUlhZVBaVEZRbVhIUE1XcGlRYTROQ1VkckZxMkFubW1RVm01dFVTb0g1SHRScGFKc1JXUEVaYUVOWmE4QnVnN3dTa1RTSzg0cnE5eHVsVG9ld1hmSTVTUnVZ?oc=5",
@@ -2488,13 +2496,6 @@
         "title": "Dan Ives Says Market Is Mispricing These 5 AI Tech Winners For 2027 — Names MSFT, PLTR, AAPL, CRWD, AMZN",
         "source": "TradingView",
         "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNTWkzdVc0c1NGSy1aSEhaVG9VaE1iZkhwSzQweVBOXzdVcHU0WTlsSnI1OGNOcjNZcEdhZjNiNkdkd2RJZ3lJdEMwQmYzTXZaSHdWNG1GdTJRX1Vtb2VjVmYyWlQtX1FIbXgwN0xWZ0ZfUDljVXo4T3dHTXdtcnVycC1nbC02S3pCYXpOWGgyMnpTYkMxT0FKcHNDMXFwQ3hPT3U2aGNLYnBIb3k2SzQ0eGV4X282NTlISUZyMmQwSHk4aWtkY2JtRUtUTlhHYWZfTWVLcTYxb0JjWk9ocVlwVHhvQkhoNm1jX3Nsd0w3RGo?oc=5",
-        "kind": "nyhet"
-      },
-      {
-        "date": "2026-12-20",
-        "title": "The Street Has Lowballed AI Capex by “50% a Year,” per Goldman’s Tony Pasquarello. That’s Great News for Nvidia",
-        "source": "TIKR.com",
-        "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNZDB5MHBrMUowcWZZVzhFc2lkRkZzOFczYXNBVmN6c3hMcUhOSWFza25hejdndnY3SjFBM0RFWGp0bl84OEg1dWl4MGpyakFLVnNSZFFmLXdVWm1QdExJdS1IZFFRN0hDcEpJNGtFQ0trQTB0MFZlcGlvWEZ3eWQ3dVBqTi1wbjJmY1ZZWXJLODNzUG1CQ05DQzQ0eFVCUkdrYVZhQ1JLelV1d1Zzb1dwa3VEaHVsOEE2MW00MkVQUzQ0Tk9VSl9BV29n?oc=5",
         "kind": "nyhet"
       }
     ]
