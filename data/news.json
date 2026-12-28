@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-27T19:52:01Z",
+  "generated": "2026-12-28T01:18:43Z",
   "sources": {
     "karsan_Google News": "https://news.google.com/rss/search?q=%22Cem+Karsan%22+when%3A14d&hl=en-US&gl=US&ceid=US%3Aen",
     "karsan_Apple Podcasts": "https://itunes.apple.com/search?term=Cem+Karsan&entity=podcastEpisode&limit=50",
@@ -667,6 +667,13 @@
     "rente10": [
       {
         "date": "2026-12-26",
+        "title": "Global Bonds Head for Worst Month in Years as 10-Year Treasury Yield Tops 5.2%",
+        "source": "BigGo Finance",
+        "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5MYWdtZW40d3BEeERlRlRON2tSNVhteEcyd2M5Vm4tVXhKcGM0QXFEVWhGOFBKWlFMbTRDall3TC1QbWpqZVAyS1JrZUNHTWlQT0JxY3REREE4RE93ckF0dVVUZ2U0VGk3b2FWM2ZxbWdHdlZ6ZlE?oc=5",
+        "kind": "nyhet"
+      },
+      {
+        "date": "2026-12-26",
         "title": "3 US Bank Stocks In Focus As 10 Year Treasury Yield Tops 5%",
         "source": "Yahoo Finance",
         "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxObGRxcnNEVldfZDg1djRFb1E4RDA0RTBKN0R3ZVMwc1k1X01rSXZPZ0F4ZHJmS0dOZjRFblpyNEU0Z0o3aVlWNWJLd1JLZGJnbkNLWm02Z3d0Sk1zeTNod1Nuc1ZuTUt2dzRKcS1DdXhhQ0tKZHFPWmRkRDdZaEtZM1lJdXNhWWlHeTNwOWROeG4?oc=5",
@@ -688,16 +695,16 @@
       },
       {
         "date": "2026-12-25",
-        "title": "When will mortgage rates go down? Why 7% could be the new normal.",
-        "source": "Yahoo Finance",
-        "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQX2I3ZXZjZGZCN1lmZXhCSW8tdFBoUlFDWEFHakJzQjlCM2Ixc0JjblNraVNSM2pYb01ZRVN0T2VwcVRQNm9DU3JkRnVEaTV5RjNpY2x5eDlLOVlETXFaajlhZGJ3LWxJaWV0cFJ5UGhzLUFZdzZSSGN6YkM5X084blBsbjdqdkJNMFZvMmEzZzU4N3o5Ym81bzlNUnhrejVDSk5STFpCYmotV0E1bzl2YUhzRDVzT0FiU21makhySXYwV3FMQVRKMmFpcWR0c2xHczdFVw?oc=5",
-        "kind": "nyhet"
-      },
-      {
-        "date": "2026-12-25",
         "title": "Rate Watch: 10-Year Treasury Yield Closes at 5.02% as 30-Year Mortgage Rate Falls to 7.15%; Pasadena SBA Loan Costs $100.12 More a Month Than in December 2025",
         "source": "Pasadena Now",
         "link": "https://news.google.com/rss/articles/CBMimwJBVV95cUxOZ3R6NGt2bEZDaTlmWlZXNTFELTNHejJoaTZial9YMkQ3azFvMTJCU3cyYmZwYm5raHZzTzlzZDJhQ2pJWDBJa1FQcmNsMzZZWUVRcWQ5dVUwNjF1WG81TzdGU1lTUWVsUHdyMS1aZmJrR2swRlpIQzhUdG1fV0xhZWZ1VmlPX1cwbTBDRk5DUGN1aHpxMjdOZmJaNVdmeDh0WlJQbzlZUE5GYXIteGlOdmZ5aEVoS3hMMzdoLXN0WndUZE5oeXVsa205TzU3akNzNUhDYm92Y2pjelJiOFBFbGxyOXZFdVk1ckQ5ZjE5WGpIMFlHUG5uVkRIWlMzTm1LODNIZGxVMHk5eGdBMlhVbmp2OHVQdVBhV2hZ?oc=5",
+        "kind": "nyhet"
+      },
+      {
+        "date": "2026-12-24",
+        "title": "When will mortgage rates go down? Why 7% could be the new normal.",
+        "source": "Yahoo Finance",
+        "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQX2I3ZXZjZGZCN1lmZXhCSW8tdFBoUlFDWEFHakJzQjlCM2Ixc0JjblNraVNSM2pYb01ZRVN0T2VwcVRQNm9DU3JkRnVEaTV5RjNpY2x5eDlLOVlETXFaajlhZGJ3LWxJaWV0cFJ5UGhzLUFZdzZSSGN6YkM5X084blBsbjdqdkJNMFZvMmEzZzU4N3o5Ym81bzlNUnhrejVDSk5STFpCYmotV0E1bzl2YUhzRDVzT0FiU21makhySXYwV3FMQVRKMmFpcWR0c2xHczdFVw?oc=5",
         "kind": "nyhet"
       },
       {
@@ -937,13 +944,6 @@
         "source": "BigGo Finance",
         "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE8tMjg3MWptV0lRdlUwU1U3cll6cHJRSVlvOC1QWEdUZTdYaFhORlRuRW8yckZtakhUOG5JZ0pzUWloMDZOOGVEV2toNktLZUtjczJSdkp1UzR6Z1JOQUNxZ2kySXpnUEJ6a291OWZsd0ZQcDZVUXc?oc=5",
         "kind": "nyhet"
-      },
-      {
-        "date": "2026-12-21",
-        "title": "US Bond market today: 30-year bond, 10-year Treasury note, 2-year US Treasury yield are enjoying record ru",
-        "source": "The Economic Times",
-        "link": "https://news.google.com/rss/articles/CBMimgJBVV95cUxPZGZBU0h5YU54UkdYLTFJV2RDUTdNVTVJRXFFN3NOOU01MXR4U3JrMTFxTTFmTzhOOVNneDhpNV9ES1Y1SGJNZy11bGRUMU1fQmhWcU5uRVpCZ0NLQTEyeWdHYkJsTVppdGMwdFVyWG5DM2Rra3BiVGlpa2hRV004MWhWSFZKSzZra3BZaThPMkl5SEswb0VfMFRzWi1abFM5X1FoaEJ4RzZLOTQyWHRvcERSVU1PRGlDOXhHMVNqaHRFdFR5aXpfZnhZdGRMVElYZl9JbUZzaGdYc1RoQkN5OHd1dElDb016OGJZYWtZV0R0endLN2lyYW9hcTBEYjVpb3NNSmRoTzB6dWF0bm5BWGxhenlkbGhtYlHSAZ8CQVVfeXFMUEdNUUh0TVR1b0EzM2J4bmFlaUM1THFXTnVwNnJqdzJZVGFxTWRSemdVNl9RX0RxX1NSYmJXeDRGa1MtU2lCRnJDUnRPNUFTS2Rxd3lCbWpDQzloMUEzdkF2dmNpRlR2alZKaURtM3NwNDNTMHhCVU9WeVJ1Z2lNb0lHUDRPNnZtVVJaQXRWc29idF9QbGFxajg1azcydmtYVHFGRXVHOEtIWHVqblhMM3M2LXFITEhLdUtUT1FHc3I0OW1Ca0hiV21vVXVieFA1bWd3Vno5akRIUGk0cmdKOEZ2TkJNbjh0MlFqWHlhVGw2bTcwdmlxLVpjakJlcjk2dmtzRUIzbVV5Vl9Cb0ZWNk51ZEpNNnE5VFA3c0VkOGc?oc=5",
-        "kind": "nyhet"
       }
     ],
     "spx": [
@@ -952,6 +952,20 @@
         "title": "If the Stock Market Crashes, History Says How Much Worse It Usually Gets After Wall Street Calls It a Bear Market",
         "source": "The Motley Fool",
         "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPMUNjaGhmNXlSUzc2NU85dUdCSDMxV3M2T2N1Z1NZTVV1dEdlbmgza1hPSkZNYmtPTlc1bEwwTUhvZXZjQmVibUJiVlhkeURoazlZN3M5QXZfN05LU0t6NUFKYl9WSzNqLW03bzlqeDVoWExBaHNvZUdnczAyRktBQ0d0bEVuNlI0M2FHNjlSZUliMVVVb0NxR3BTOWV4N2dxOVdCam94UHhUd24wMXE1Y2ZiUkZ4TDM5TFlqTUxyb2tzNUliWmZQZW9YRHRMVVdDU2Vwa0d4TjllQWFXNmg3VjdQZy16SWJYRmRB?oc=5",
+        "kind": "nyhet"
+      },
+      {
+        "date": "2026-12-27",
+        "title": "If the Stock Market Crashes, History Says How Much Worse It Usually Gets After Wall Street Calls It a Bear Market",
+        "source": "Longbridge",
+        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5hQ2FHSG5XRnZyMFhfUEwwN2hBdXoyMFZxUENkLWp5VFFrd2pPZWFWYWtKeS1zUGNtcDhLYzVGTjd5c1Z1bUFTeUNTNDZta0x5NVE?oc=5",
+        "kind": "nyhet"
+      },
+      {
+        "date": "2026-12-27",
+        "title": "If the Stock Market Crashes, History Says How Much Worse It Usually Gets After Wall Street Calls It a Bear Market",
+        "source": "AOL.ca",
+        "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNVWVFWTJPa0h3OEpRdlRXNHd0Z0xkYTl2M2pwZ0dXVVNIekVxMjJUbTI3SGRqa00xNmpUbG05OVR1RmoyejNwZUtraFBwalhhU0kwOTUya0VpYnpIMER6OTM1aXdCZ1dZUTRtc1psYlZlT1o3WFkyNEp0Ym1GZGpmbG53?oc=5",
         "kind": "nyhet"
       },
       {
@@ -1211,20 +1225,6 @@
         "title": "2 Financial Stocks to Buy That Beat the S&P 500 in Every Bear Market Since 1980",
         "source": "The Globe and Mail",
         "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPVm9FZmhnVFlJQmlmWUNMVUl1SVl1NXZpZktaV1RGdHBrQzhmcXQwQzF4YXRQck9QdGVaeFlBMnNycDRDTE5DOUNKZDZJWjZYTGJhaWxZMkhKeWU2OHVCdXVKUTM1b1phNVRlYzd2S0NxVEZTRXctT0FWSkpQeDI4UE9YU19jQnlWT0ZZMF9HRUxfUDFYTDNPa3ZtVWxDOFk5SXdkNXFqd1JjbGctcXZ6NVVXc0JiTFAtSkJUSjhtMTBMV0R5UGVXUWFkelBxMWt2VElVS2Q5UVg3eVpadUlzSnB4b2hCcktNRldJZ3lqdEFDalgwOS1kTw?oc=5",
-        "kind": "nyhet"
-      },
-      {
-        "date": "2026-12-22",
-        "title": "2 Financial Stocks to Buy That Beat the S&P 500 in Every Bear Market Since 1980",
-        "source": "WEEX",
-        "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOejBGNGRfZVJObU9JOE1ueTFaWE9XbjZwUHZPa3o4d2E0V0dfazNzNXp5MnYxQW0zWEFBb1B2eDBLeHg2R0FPaXhkWElaMWNUX0wxamt6YkNOeURtZ0VEUWpZdUptMHVBV0VfRjQ2M0t5aXR6V2NDX3FMNWtlYVF4WTVxV2xWd0hJbGNpS21EN09JbHVUX3hWYnhQdzFMa0s0U0VoR1JvTlRTZE5BOGhMb3o0b2ZSbzBSV2Z0ZElXd242YWhwaHQ2NlZVSVJIVVJTS211NEVB?oc=5",
-        "kind": "nyhet"
-      },
-      {
-        "date": "2026-12-22",
-        "title": "2 Financial Stocks to Buy That Beat the S&P 500 in Every Bear Market Since 1980",
-        "source": "The Globe and Mail",
-        "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQMkl0c0hxWTZnRFItUkxpS2ZRVEs4OE0tRERqQzNlekR3N2hGclFadUJwOFk1TXEtNDlsQlk4U2NUVzNVNGpQMW1Fa0gzWkV3enQ3aVB5UEJMVll0YlpVWnJlVjZxT3JHSkstMzdTOWRPSDMwU2pueGh4Y1BiY0FhenZjQ3ZtWTBrb24taWNMNVRtbzRMNGQ4ZS05Mkl4S2E5Z0wtZWNUTHpRTUFudW1yeTVjRF8zT1hyQzlmTk0tZmdoZndUTFJJTklveDBiV2drcXpuZ2ZFS2x3ZXNKMFZDQTVsN3BRNGVpUG5hZlNqWUZvTDZvcVpFOThR?oc=5",
         "kind": "nyhet"
       }
     ],
@@ -2000,6 +2000,13 @@
       },
       {
         "date": "2026-12-24",
+        "title": "Japanese Yen gains ground even as Fed rate hike expectations remain firm",
+        "source": "www.tmgm.com",
+        "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQWlowa1EzR2JKRDU2N0EyWW5zRU9Dc2RyMnZZVFE1VmNwbGYtRkQ1T2UzVnZvdlptYjFyTFNhOFhDdF81aUxBR0VkNWVZM3dWMjJ1OWdMSXNiMkdJZFREQjEtbGI0WWk3VWlzMlBVUXdsMjhEWTl1Rzg4bTg5Mm9lcHNsYkNLZ01nRElPV1YtazE2UjhfbXoxMlNuZXdtUms3VTVtWkZHZ0gyQnU5V0UtN2x6UGk4NnY4eDFLTFdiZHZOTnNxbEE1NV9DODBEZw?oc=5",
+        "kind": "nyhet"
+      },
+      {
+        "date": "2026-12-24",
         "title": "India’s Inflation May Surge To 6.4% In FY27, Fitch Signals Another RBI Rate Hike To 6.25%",
         "source": "Free Press Journal",
         "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPVlVqb2ROMnExUGhYWnhoZHBpSE5zZUQ5dXpTUmd2Q21IVnBrVGtNYjM2elRjaENxU25QTkdSVW5LWmUtQUNUZld4XzVvUDlkQmJkRDBPNTNZQmZEMFA1YVN6emVxZFdSMEhoUU1teEZCaDBtd2tPYUJSQ2FjUlhiR2xBY3lGejdmQXBGRkNSU2xSaTczTmpCakZzeFlvTUZzQm40aW5sNXZCZzNVR2lzdEppV2VZaHJjMnNfTWNLT3FhUdIBxwFBVV95cUxPS0d2RUVYeUZaOUdNbjNBSjdBU3phaElmcGgwWS00blh3cmpuOEtlUmNOT2lwU2FVSFRzMkkwMTRLcm9XbzkwdzBnX1g0Wlc3eldnOXZDZHJWaThjWHlsWnpyeVNCWW1EREFyWDNycU1RRnNRMFcxUnBRWEwyTi1iN19PX0EzdmQxOThKVURUQkd6OGRsU0VlY2h1V3dGU1VZMU5tOUZIemFYLVV4WENEckFZTU5FVUZ2ck1YblJDa3dnZTJPM2Vv?oc=5",
@@ -2207,13 +2214,6 @@
         "source": "Informist",
         "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQMjZGM1FVWEJYZmtSSnh6V2c3RzZuWHRpVG9FSkxPNFFXWkNCR1VPMDlnQ1BLTkp4bDBKSFlNcnVwMDZRR0ZjNDZrWWZLcjNQdHc3RkJwRUZ6NUxWejdlUzhtM1lZXzVWX1dLZUkyeGVZVl9jeGY0elNzeVJNQ045d2d5WkxIcTRqUTFybG9lTVE0M1pTQmV4aXJlcmE3bzZTREZqWDlpdmxJRWJ4aERabkFXaE5JOUpZUkZBR3J1cEQyRTlfRkRuQ2FWN3RIQ00?oc=5",
         "kind": "nyhet"
-      },
-      {
-        "date": "2026-12-18",
-        "title": "Lost retirement savings, IRS help: What the new bipartisan bill means for Americans",
-        "source": "The Financial Express",
-        "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQLUNtcHVvTFRhTWpMYXBiRnNnbEVQLVk2bWU1aDVUVzU3YzVjUzhFOTdua2lXdlRrZklDVFI4Nkl1bERiWVE2a2Jsa2ptYmYxbkR4TFRDam9DZ1BtekZ6U2FjRDZxNTM3Y2FLZUh5Vy13c1M4cWUwZVdaTzJXajgxRDJRRlBCYkw5Q1BjQmdEZ1hOMDFMOVF0TW1oalpxTGdxVjl3OWFOV0pMd1I0UlI5SUdwcUYwZ0kwV0RwZ1JKM2RVRFNVWkdmQXdGVElvV2RnekVLOE5OTnh0UdIB4AFBVV95cUxQRlVjcUdsZ1dpOHBfTmxWZS1iQ2x0ZTc5UEE5ODkxWkdrV0JJMkVlN2lzZzFHMDZzbWUxc09CWURrdlhNQktPTTQ3cTR0SFBEbkdURTVmMW85S1FzODZnLTFmUkhkQ1ljZmtialNyamljN1VpQmhHV09rZzRfTXJEcFphUjdIbC1mWDdhWFlqMmx2eWFXMThOY1AtTEEtWW9UNm95elFTRFJIZmFva0lmYjFmSkx3M0dnRVduRWg5R3Q0aERGSHVTVEh0T3FrTFh3VmZnXzNnNzRjNDNXX0p3OQ?oc=5",
-        "kind": "nyhet"
       }
     ],
     "ai_kreditt": [
@@ -2257,6 +2257,13 @@
         "title": "Opinion: Top Five Hyperscalers Spend “Over $1 Trillion” Next Year, per Jim Lebenthal. That Floor Should Steady Nvidia Holders",
         "source": "Yahoo Finance",
         "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOYU1ucEFBRDFZaGxURVdPS184MnpmUlFoUTJhNmNRSWk3MzlHa2VsY1NUNkVXOWFiN2pBcmF3M0VsMEM2TVB5R2cxeVZmNzZrZjBjY3QxVVZOaDVmWHFERW5jWURZUktkMTJVd1BOWWV0aGZzMDFUc0VnVzh3ZTFqU2h1QUJvdFhYX0Z0NlNwWDhJa3dCRFFjdzdmZVdkU283dUE?oc=5",
+        "kind": "nyhet"
+      },
+      {
+        "date": "2026-12-26",
+        "title": "Microsoft, Meta And Google Just Silenced AI Spending Critics In One Earnings Night As Big Tech Capex Swells To $725B",
+        "source": "Stocktwits",
+        "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNQ2ZDQkRWWGZaNVdBV1UwS0FEY0RvVVJqUFUxNXd2eHpWM1haeXltLUNpaXB2TW5kcHlJRFo0WFNOQWZFaGNDZ2p3WlcwZjhPVndrYkQwWVAxR0tVVnotaFdDNnZHT1IxZ1BJVHJXZXFpVG5ROUlMcGZoR29iczhkOGM4VG9UMEVWWHJoUEY5TlBCN0RiTEotLTFWNVdFZHZpUmVBOHBuYWVaN0xYMEJzSkgtSno4WHhuc2x4TmpMUkV5bHJDaTNqVHFKalBIMl9pZ01MSjF2a0hpczUtYjMxUHk1OGt0VUxxbHRuaHZ3Nkt4ekRLTl9YZzVQX04wYjFUS25wLUZwWUJwTFU?oc=5",
         "kind": "nyhet"
       },
       {
@@ -2488,13 +2495,6 @@
         "title": "KraneShares 2027 AI Outlook: Is The Market Calling The Peak Too Early?",
         "source": "KraneShares",
         "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPYTYtZzRwSExNVThzYzhHNHBrZjExSUw3ODhUSHhjOEgtTXZBRGhkcHJQUGxDQmQwZWZudk5lNU9sNEljdjY3VjlsRnE1WnJhOXZQcFVjX3BfbXZMNTRiSkRHRUtnT3E2cWxOdVpWTmNYZWIybExDZDc5STctSVJHeExCcW5KcDd1Yk1vRDdDUVFRUm5udnRiYw?oc=5",
-        "kind": "nyhet"
-      },
-      {
-        "date": "2026-12-21",
-        "title": "JPMorgan, Bernstein See AI Capex Boom Giving Way To Credit Discipline In 2027 — Meta, Google, Hyperscalers Better Placed To Reap Gain",
-        "source": "Stocktwits",
-        "link": "https://news.google.com/rss/articles/CBMingJBVV95cUxNTDU1VjhhN09DQ2JaRjhuVi1TU1dndVRqaFVUWjNEd2hWeXFRcHltWXZsTmIyY1BzNGV3UnV6S2FIYTdGcGNudGQxeV9rQ1daYmx5dGdYWlpkYmlIeGQtT1B4WVJMcW80bWszV3RYRHpDcFRpX3A4alJwTzRxeXZNZWIydlMyMkV6N3pyTXc5Z3FSYmhxMS1PZmY4YlVvQy16ZFVPcGkxNU53djdhN0VQaHRnZ1lLVW1sNVM4SUswUkI5SmJhM053VHlZb0huYkJ2OGo4YjJfT2thZzM2blplYV9zUUE1R3I0OG1aRHJ2cmkybUZkMXFhYUZWbGo1elNVY01NOW9uTzdsUHdoQlVMelZCaXNiR1R5Q0RoaUhB?oc=5",
         "kind": "nyhet"
       }
     ]
