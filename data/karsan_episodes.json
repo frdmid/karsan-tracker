@@ -2190,8 +2190,8 @@
       "date": "2024-01-24",
       "show": "The Market Huddle",
       "title": "MH+ Ep. 26 Gamma Loop (guest: Cem Karsan)",
-      "link": "https://podcasts.apple.com/us/podcast/mh-ep-26-gamma-loop-guest-cem-karsan/id1444520320?i=1000642773042&uo=4",
-      "audio": "https://markethuddle.com/podcast-download/2638/mh-ep-26-gamma-loop-guest-cem-karsan.mp3",
+      "link": "https://podcasts.apple.com/us/podcast/mh-ep-26-gamma-loop-guest-cem-karsan/id1444520320?i=1000809843024&uo=4",
+      "audio": "https://media.transistor.fm/302df334/d7a28dd7.mp3",
       "minutes": 40,
       "collection_id": 1444520320
     },
@@ -2315,6 +2315,16 @@
       "minutes": 76,
       "collection_id": 1490296778
     },
+    "6f1af1296977": {
+      "id": "6f1af1296977",
+      "date": "2023-03-24",
+      "show": "The Market Huddle",
+      "title": "Wrong Answer to the Right Question (guests: Russell Clark, Cem Karsan)",
+      "link": "https://podcasts.apple.com/us/podcast/wrong-answer-to-the-right-question-guests-russell/id1444520320?i=1000809843245&uo=4",
+      "audio": "https://media.transistor.fm/ea8b1456/1975e0f9.mp3",
+      "minutes": 199,
+      "collection_id": 1444520320
+    },
     "7d3a3d3cee21": {
       "id": "7d3a3d3cee21",
       "date": "2022-11-19",
@@ -2426,5 +2436,5 @@
       "collection_id": 1128955736
     }
   },
-  "generated": "2026-12-28T22:38:43Z"
+  "generated": "2026-12-29T07:20:43Z"
 }
