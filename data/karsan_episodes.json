@@ -1,5 +1,19 @@
 {
   "episodes": {
+    "fa7980522098": {
+      "id": "fa7980522098",
+      "date": "2026-12-30",
+      "show": "Top Traders Unplugged",
+      "title": "UGO15: The Market Went Nowhere. The Risks Didn't. ft. Noel Smith Part 1",
+      "link": "http://localhost:8888/TopTradersUnplugged/ttu-2021/homepage/ugo15-the-market-went-nowhere-the-risks-didnt-ft-noel-smith-part-1",
+      "audio": "https://episodes.captivate.fm/episode/7803bcff-7392-4c6f-b89f-0351acb1ca6c.mp3",
+      "feed_url": "https://feeds.captivate.fm/top-traders-unplugged/",
+      "transcript_status": "ok",
+      "transcript_source": "RSS podcast:transcript (application/json)",
+      "transcript_url": "https://transcripts.captivate.fm/transcript/202ca4e5-9286-41b9-adbc-761329033c3b/transcript.json",
+      "transcript_words": 9666,
+      "message": "Transkripsjon funnet. Venter på analyse i Claude Code (be om å analysere nye Karsan-episoder)."
+    },
     "856fc6c38b3f": {
       "id": "856fc6c38b3f",
       "date": "2026-12-16",
@@ -2448,5 +2462,5 @@
       "collection_id": 1128955736
     }
   },
-  "generated": "2026-12-30T06:45:33Z"
+  "generated": "2026-12-30T17:07:04Z"
 }
