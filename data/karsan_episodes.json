@@ -2463,6 +2463,16 @@
       "minutes": 61,
       "collection_id": 1520209098
     },
+    "7ed6c7c0989e": {
+      "id": "7ed6c7c0989e",
+      "date": "2020-10-15",
+      "show": "The Derivative",
+      "title": "Vol Curves and Vanna Charm with Cem Karsan",
+      "link": "https://podcasts.apple.com/us/podcast/vol-curves-and-vanna-charm-with-cem-karsan/id1497570451?i=1000494862818&uo=4",
+      "audio": "https://anchor.fm/s/11908b3c/podcast/play/21146560/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2020-9-15%2F118623584-44100-2-023b26c1f4508.m4a",
+      "minutes": 92,
+      "collection_id": 1497570451
+    },
     "7d8963735a63": {
       "id": "7d8963735a63",
       "date": "2020-09-30",
@@ -2474,5 +2484,5 @@
       "collection_id": 1128955736
     }
   },
-  "generated": "2027-01-01T23:49:51Z"
+  "generated": "2027-01-02T06:41:14Z"
 }
